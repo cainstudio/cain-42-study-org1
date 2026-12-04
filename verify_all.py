@@ -141,7 +141,8 @@ def main():
     global FULL
     args = [a for a in sys.argv[1:] if a != "--full"]; FULL = "--full" in sys.argv or bool(args)
     flt = args[0] if args else ""
-    ds = sorted(d for d in glob.glob(os.path.join(HERE, "bundles", "*")) if os.path.isdir(d) and flt in os.path.basename(d))
+    roots = [os.path.join(HERE, n) for n in ("bundles", "bundle") if os.path.isdir(os.path.join(HERE, n))]
+    ds = sorted(d for root in roots for d in glob.glob(os.path.join(root, "*")) if os.path.isdir(d) and flt in os.path.basename(d))
     t0 = time.time()
     with ThreadPoolExecutor(max_workers=os.cpu_count() or 4) as ex:
         res = list(ex.map(check, ds))
