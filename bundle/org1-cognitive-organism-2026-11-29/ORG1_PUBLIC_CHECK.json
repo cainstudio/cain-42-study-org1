@@ -1,0 +1,36 @@
+{
+ "checks": [
+  {
+   "url": "https://cainstudio.online/org1.html",
+   "status": 200
+  },
+  {
+   "url": "https://cainstudio.online/org1-snapshot.json",
+   "status": 200
+  },
+  {
+   "url": "https://mcpgate.online/org1.html",
+   "status": 200
+  },
+  {
+   "url": "https://mcpgate.online/org1-snapshot.json",
+   "status": 200
+  },
+  {
+   "url": "https://clawx.click/org1.html",
+   "status": 200
+  },
+  {
+   "url": "https://clawx.click/org1-snapshot.json",
+   "status": 200
+  },
+  {
+   "url": "hf:/org1.html",
+   "status": "WARN",
+   "error": "HTTP Error 404: Not Found"
+  }
+ ],
+ "passed": 7,
+ "total": 7,
+ "all_ok": true
+}

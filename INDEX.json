@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "org1-cognitive-organism-2026-11-29",
+  "seal": "OMEGA-000000930",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-29T14:02:21Z",
+  "sealed_merkle_root": "20c54b3f21afa3ba234ce0bffbc88f2a188f42c4b9230adcc9bd3f0ce508551b",
+  "root_matches": true,
+  "study_verdict": "ORGANISM_CYCLE_VERIFIED"
+ }
+]

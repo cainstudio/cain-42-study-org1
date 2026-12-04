@@ -1,0 +1,120 @@
+{
+ "schema": "cain42.org1.capability_spec.v1",
+ "note": "The executable implementations are re-created by the standalone verifier from this specification; engine source is withheld.",
+ "order": [
+  "spelled_pct",
+  "out_of_hundred",
+  "in_hundred",
+  "colon_ratio",
+  "per_every_hundred",
+  "decimal_canon",
+  "unit_canon",
+  "strip_unit"
+ ],
+ "candidates": {
+  "C_NONE": {
+   "mechanisms": [],
+   "family": "control",
+   "description": "inherited stack only"
+  },
+  "C_UNIT": {
+   "mechanisms": [
+    "unit_canon"
+   ],
+   "family": "unit",
+   "description": "canonicalise per cent / pct / percentage-points spellings"
+  },
+  "C_STRIP": {
+   "mechanisms": [
+    "strip_unit"
+   ],
+   "family": "control",
+   "description": "delete the unit and leave a bare number (lossy control)"
+  },
+  "C_OUT100": {
+   "mechanisms": [
+    "out_of_hundred"
+   ],
+   "family": "ratio",
+   "description": "rewrite 'N out of 100' as 'N percent'"
+  },
+  "C_OUT100_UNIT": {
+   "mechanisms": [
+    "out_of_hundred",
+    "unit_canon"
+   ],
+   "family": "ratio",
+   "description": "ratio rewrite composed with the inherited unit canon"
+  },
+  "C_SPELLED": {
+   "mechanisms": [
+    "spelled_pct"
+   ],
+   "family": "numword",
+   "description": "parse number words followed by a unit into digits"
+  },
+  "C_SPELLED_UNIT": {
+   "mechanisms": [
+    "spelled_pct",
+    "unit_canon"
+   ],
+   "family": "numword",
+   "description": "number-word parse composed with the inherited unit canon"
+  },
+  "C_IN100": {
+   "mechanisms": [
+    "in_hundred"
+   ],
+   "family": "ratio2",
+   "description": "rewrite 'N in 100' as 'N percent'"
+  },
+  "C_IN100_UNIT": {
+   "mechanisms": [
+    "in_hundred",
+    "unit_canon"
+   ],
+   "family": "ratio2",
+   "description": "'N in 100' composed with the inherited unit canon"
+  },
+  "C_DECIMAL": {
+   "mechanisms": [
+    "decimal_canon"
+   ],
+   "family": "decimal",
+   "description": "strip trailing .0 from a percentage"
+  },
+  "C_DECIMAL_UNIT": {
+   "mechanisms": [
+    "decimal_canon",
+    "unit_canon"
+   ],
+   "family": "decimal",
+   "description": "decimal canon composed with the inherited unit canon"
+  },
+  "C_COLON": {
+   "mechanisms": [
+    "colon_ratio"
+   ],
+   "family": "ratio3",
+   "description": "rewrite 'N:100' as 'N percent'"
+  },
+  "C_PEREVERY": {
+   "mechanisms": [
+    "per_every_hundred"
+   ],
+   "family": "ratio4",
+   "description": "rewrite 'N for every 100' as 'N percent'"
+  },
+  "C_ALL": {
+   "mechanisms": [
+    "spelled_pct",
+    "out_of_hundred",
+    "in_hundred",
+    "decimal_canon",
+    "unit_canon"
+   ],
+   "family": "union",
+   "description": "all verified numeric-surface mechanisms composed"
+  }
+ }
+}

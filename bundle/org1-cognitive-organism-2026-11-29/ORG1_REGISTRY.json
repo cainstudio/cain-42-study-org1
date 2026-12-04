@@ -1,0 +1,334 @@
+{
+ "schema": "cain42.org1.registry.v1",
+ "public_key": "b1dbc073680adca00823762111adf5c4fc84cf7616de01e09d035e9177cd60bd",
+ "capabilities": [
+  {
+   "cap_id": "ORG1-C_SPELLED-G1",
+   "version": 1,
+   "name": "parse number words followed by a unit into digits",
+   "mechanisms": [
+    "spelled_pct"
+   ],
+   "generation": 1,
+   "parents": [
+    "ACX-SURFACE-INVARIANT-v1"
+   ],
+   "limitations": [
+    "surface normalisation only; the E161 solver is unchanged",
+    "constructed surface perturbations of real CLADDER stories",
+    "numeric notation only; no other linguistic surface is covered"
+   ],
+   "evidence": {
+    "gates_passed": true,
+    "gates": {
+     "dev_gain": {
+      "value": 0.2818,
+      "passed": true
+     },
+     "verify_gain": {
+      "value": 0.1889,
+      "passed": true
+     },
+     "mcnemar": {
+      "lost": 13,
+      "gained": 47,
+      "n_discordant": 60,
+      "p_one_sided": 6.073354011478654e-06,
+      "passed": true
+     },
+     "no_regression": {
+      "value": 0.0,
+      "passed": true
+     }
+    },
+    "generation": "G1",
+    "gap_family": "spelled",
+    "dev_gain": 0.28181818181818186,
+    "verify_gain": 0.18888888888888888,
+    "mcnemar": {
+     "lost": 13,
+     "gained": 47,
+     "n_discordant": 60,
+     "p_one_sided": 6.073354011478654e-06
+    }
+   },
+   "state": "VERIFIED",
+   "created_at": "2026-11-29T13:53:50Z",
+   "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+   "entry_hash": "6795514027223367e83d51b7833f6a221008f1ec1884ea497465d8a259d922fe",
+   "signature": "d8c90b678f43a3b6291f117968f8ec054a5eb368b7548823b2d85d20c5c272d5612e25dd6186d4498f848b0cccf3a7256c890c7120b1b64fbdc55e4bfceff408"
+  },
+  {
+   "cap_id": "ORG1-C_UNIT-G2",
+   "version": 1,
+   "name": "canonicalise per cent / pct / percentage-points spellings",
+   "mechanisms": [
+    "unit_canon"
+   ],
+   "generation": 2,
+   "parents": [
+    "ACX-SURFACE-INVARIANT-v1",
+    "ORG1-C_SPELLED-G1"
+   ],
+   "limitations": [
+    "surface normalisation only; the E161 solver is unchanged",
+    "constructed surface perturbations of real CLADDER stories",
+    "numeric notation only; no other linguistic surface is covered"
+   ],
+   "evidence": {
+    "gates_passed": true,
+    "gates": {
+     "dev_gain": {
+      "value": 0.2955,
+      "passed": true
+     },
+     "verify_gain": {
+      "value": 0.1889,
+      "passed": true
+     },
+     "mcnemar": {
+      "lost": 15,
+      "gained": 49,
+      "n_discordant": 64,
+      "p_one_sided": 1.2182286081466635e-05,
+      "passed": true
+     },
+     "no_regression": {
+      "value": 0.0,
+      "passed": true
+     }
+    },
+    "generation": "G2",
+    "gap_family": "pct_word",
+    "dev_gain": 0.2954545454545455,
+    "verify_gain": 0.18888888888888888,
+    "mcnemar": {
+     "lost": 15,
+     "gained": 49,
+     "n_discordant": 64,
+     "p_one_sided": 1.2182286081466635e-05
+    }
+   },
+   "state": "VERIFIED",
+   "created_at": "2026-11-29T13:53:54Z",
+   "prev_hash": "6795514027223367e83d51b7833f6a221008f1ec1884ea497465d8a259d922fe",
+   "entry_hash": "a79203574d0026247ef64c3d8c3066ef4450a9d05d4d902cee29866a8770aec6",
+   "signature": "b538bb717b090767b5f143ca626a98f06d7cacd5dd5a64bc663f14e74dedf20dc949c73e9c4eba3f5399d5b1d315216355e952b18e84164a5c951bee155c3407"
+  },
+  {
+   "cap_id": "ORG1-RSI2-C_COLON-META",
+   "version": 1,
+   "name": "RSI2 discovery of C_COLON",
+   "mechanisms": [
+    "colon_ratio"
+   ],
+   "generation": 4,
+   "parents": [
+    "ACX-SURFACE-INVARIANT-v1",
+    "ORG1-C_SPELLED-G1",
+    "ORG1-C_UNIT-G2"
+   ],
+   "limitations": [
+    "discovered by a policy comparison, not by the generation loop",
+    "surface normalisation only; E161 solver unchanged"
+   ],
+   "evidence": {
+    "gates_passed": true,
+    "policy": "VOI",
+    "dev_accuracy": 0.9045454545454545,
+    "verify_gain": 0.1778,
+    "mcnemar": {
+     "lost": 18,
+     "gained": 50,
+     "n_discordant": 68,
+     "p_one_sided": 6.541938077099227e-05
+    },
+    "gates": {
+     "dev_gain": {
+      "passed": true
+     },
+     "verify_gain": {
+      "value": 0.1778,
+      "passed": true
+     },
+     "mcnemar": {
+      "passed": true
+     }
+    }
+   },
+   "state": "VERIFIED",
+   "created_at": "2026-11-29T13:54:17Z",
+   "prev_hash": "a79203574d0026247ef64c3d8c3066ef4450a9d05d4d902cee29866a8770aec6",
+   "entry_hash": "342b8bad7f5860f833405a0ad670640d0b8d0393ea1d98c2a4523a05b5fd7608",
+   "signature": "b1fd9cfd78efd155346d9f0d2df4ed05ce315666cf4174d28b4f5bad6cd0b8a427dfe0573922adb44c0f9d4cd3f7860dc6e52d5cbd4edee62f8a984b96caa807"
+  },
+  {
+   "cap_id": "ORG1-RSI3-C_PEREVERY-META",
+   "version": 1,
+   "name": "RSI3 discovery of C_PEREVERY",
+   "mechanisms": [
+    "per_every_hundred"
+   ],
+   "generation": 5,
+   "parents": [
+    "ACX-SURFACE-INVARIANT-v1",
+    "ORG1-C_SPELLED-G1",
+    "ORG1-C_UNIT-G2",
+    "ORG1-RSI2-C_COLON-META"
+   ],
+   "limitations": [
+    "discovered by a policy comparison, not by the generation loop",
+    "surface normalisation only; E161 solver unchanged"
+   ],
+   "evidence": {
+    "gates_passed": true,
+    "policy": "VOI_V2",
+    "dev_accuracy": 0.8863636363636364,
+    "verify_gain": 0.1667,
+    "mcnemar": {
+     "lost": 15,
+     "gained": 45,
+     "n_discordant": 60,
+     "p_one_sided": 6.725704046424766e-05
+    },
+    "gates": {
+     "dev_gain": {
+      "passed": true
+     },
+     "verify_gain": {
+      "value": 0.1667,
+      "passed": true
+     },
+     "mcnemar": {
+      "passed": true
+     }
+    }
+   },
+   "state": "VERIFIED",
+   "created_at": "2026-11-29T13:54:17Z",
+   "prev_hash": "342b8bad7f5860f833405a0ad670640d0b8d0393ea1d98c2a4523a05b5fd7608",
+   "entry_hash": "b6c61121c77646b33becf6b04eab37a53c95c099690385c73f3224e71150a53e",
+   "signature": "4a325f8056351d1dc012407d5427ada25a0b8c6e9190de85682ed4d17f653a1960635fa4247ed38bcd7ef3981eb0e219fd25d781ca70845a60e1c282ca218001"
+  },
+  {
+   "cap_id": "ORG1-UNION-FINAL",
+   "version": 1,
+   "name": "composed numeric-surface stack",
+   "mechanisms": [
+    "spelled_pct",
+    "unit_canon",
+    "colon_ratio",
+    "per_every_hundred"
+   ],
+   "generation": 5,
+   "parents": [
+    "ACX-SURFACE-INVARIANT-v1",
+    "ORG1-C_SPELLED-G1",
+    "ORG1-C_UNIT-G2",
+    "ORG1-RSI2-C_COLON-META",
+    "ORG1-RSI3-C_PEREVERY-META"
+   ],
+   "limitations": [
+    "composition of all verified numeric-surface mechanisms",
+    "surface normalisation only; E161 solver unchanged"
+   ],
+   "evidence": {
+    "gates_passed": true,
+    "composition": {
+     "families": [
+      "per_cent",
+      "out_of_100",
+      "spelled"
+     ],
+     "split": "verify",
+     "table": {
+      "seed_only": 0.5907,
+      "unit_only": 0.7296,
+      "spelled_only": 0.6537,
+      "inherited": 0.7926
+     },
+     "composition_present": true,
+     "beats_best_component_by_2pp": true,
+     "verdict": "SUPPORTED"
+    },
+    "transfer": {
+     "family": "mixed",
+     "holdout": {
+      "primary": {
+       "seed": 0.6375,
+       "inherited": 0.8938,
+       "gain": 0.2563,
+       "n": 160
+      },
+      "replication": {
+       "seed": 0.6,
+       "inherited": 0.8688,
+       "gain": 0.2688,
+       "n": 160
+      }
+     },
+     "verdict": "SUPPORTED"
+    }
+   },
+   "state": "VERIFIED",
+   "created_at": "2026-11-29T13:54:17Z",
+   "prev_hash": "b6c61121c77646b33becf6b04eab37a53c95c099690385c73f3224e71150a53e",
+   "entry_hash": "61e16cc234704e8ac5034dfcd78f4181a64061ef09686858cd8deaa34553f810",
+   "signature": "c6e259758d0bd860fb19cd24b7435e374153f4cdec0e505d0484b9d069727b60a1bf9d255be30e40f0945384bdb5f60c90bfaf75baf2a47fd65d636c3e7a250e"
+  }
+ ],
+ "revocations": [],
+ "lineage": [
+  {
+   "seq": 1,
+   "cap_id": "ORG1-C_SPELLED-G1",
+   "generation": 1,
+   "operation": "inherit",
+   "parents": "[\"ACX-SURFACE-INVARIANT-v1\"]",
+   "at": "2026-11-29T13:53:50Z",
+   "entry_hash": "6795514027223367e83d51b7833f6a221008f1ec1884ea497465d8a259d922fe"
+  },
+  {
+   "seq": 2,
+   "cap_id": "ORG1-C_UNIT-G2",
+   "generation": 2,
+   "operation": "inherit",
+   "parents": "[\"ACX-SURFACE-INVARIANT-v1\", \"ORG1-C_SPELLED-G1\"]",
+   "at": "2026-11-29T13:53:54Z",
+   "entry_hash": "a79203574d0026247ef64c3d8c3066ef4450a9d05d4d902cee29866a8770aec6"
+  },
+  {
+   "seq": 3,
+   "cap_id": "ORG1-RSI2-C_COLON-META",
+   "generation": 4,
+   "operation": "inherit",
+   "parents": "[\"ACX-SURFACE-INVARIANT-v1\", \"ORG1-C_SPELLED-G1\", \"ORG1-C_UNIT-G2\"]",
+   "at": "2026-11-29T13:54:17Z",
+   "entry_hash": "342b8bad7f5860f833405a0ad670640d0b8d0393ea1d98c2a4523a05b5fd7608"
+  },
+  {
+   "seq": 4,
+   "cap_id": "ORG1-RSI3-C_PEREVERY-META",
+   "generation": 5,
+   "operation": "inherit",
+   "parents": "[\"ACX-SURFACE-INVARIANT-v1\", \"ORG1-C_SPELLED-G1\", \"ORG1-C_UNIT-G2\", \"ORG1-RSI2-C_COLON-META\"]",
+   "at": "2026-11-29T13:54:17Z",
+   "entry_hash": "b6c61121c77646b33becf6b04eab37a53c95c099690385c73f3224e71150a53e"
+  },
+  {
+   "seq": 5,
+   "cap_id": "ORG1-UNION-FINAL",
+   "generation": 5,
+   "operation": "inherit",
+   "parents": "[\"ACX-SURFACE-INVARIANT-v1\", \"ORG1-C_SPELLED-G1\", \"ORG1-C_UNIT-G2\", \"ORG1-RSI2-C_COLON-META\", \"ORG1-RSI3-C_PEREVERY-META\"]",
+   "at": "2026-11-29T13:54:17Z",
+   "entry_hash": "61e16cc234704e8ac5034dfcd78f4181a64061ef09686858cd8deaa34553f810"
+  }
+ ],
+ "chain": {
+  "entries": 5,
+  "valid": true,
+  "bad": [],
+  "head": "61e16cc234704e8ac5034dfcd78f4181a64061ef09686858cd8deaa34553f810"
+ }
+}

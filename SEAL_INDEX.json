@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "org1-cognitive-organism-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/org1-cognitive-organism-2026-11-29/",
+   "decision_id": "fd_07388c5ea6be4d39a0834947",
+   "ip_flagged": 0,
+   "merkle_root": "20c54b3f21afa3ba234ce0bffbc88f2a188f42c4b9230adcc9bd3f0ce508551b",
+   "seal_label": "OMEGA-000000930",
+   "seal_number": 930,
+   "sealed_at": "2026-11-29T14:02:21Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_org1_offline.py: exit 0 \u00b7 19 passed, 0 failed"
+  }
+ }
+}

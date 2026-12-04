@@ -1,0 +1,86 @@
+{
+ "schema": "cain42.org1.preregistration.v1",
+ "evolution": "ORG-1",
+ "frozen_at": "2026-11-29T13:53:44Z",
+ "question": "Can a governed organism discover, verify, inherit, compose and transfer a real surface-normalisation capability across generations, and does improving its discovery policy improve subsequent discovery?",
+ "inherited_seed": {
+  "capability": "ACX-SURFACE-INVARIANT-v1",
+  "seal": 880,
+  "source": "clawx.click/evidence/acx-surface-invariant-2026-11-29/"
+ },
+ "thresholds": {
+  "min_gain_dev": 0.05,
+  "min_gain_verify": 0.05,
+  "max_regression": 0.02,
+  "alpha": 0.05,
+  "dev_rows": 220,
+  "verify_rows": 180,
+  "holdout_rows": 160
+ },
+ "salt_commitments": {
+  "verify": "33c0027dbd73523fb68a23d4da65b47699f943e8acaab43b25a0a37096ee4b0e",
+  "primary": "0761abf2419b6a71661ca70901fa7412b16a522c1ed82ae83a558213c2b7a4b4",
+  "replication": "99b43f0a7322392fcb6a32efc30e0bc7828d0974215481668901fb32cb714201"
+ },
+ "code_sha256": {
+  "/root/cain-studio-platform/cain/organism/capabilities.py": "d4eb66d905c0c784ac68f0d66a6891b3e5d9328f9df3d3cd2a735f9a328bbeb4",
+  "/root/cain-studio-platform/cain/organism/domain.py": "7444fad98ea4d76704a0ea040aca3bef480b7d4f6efb1c034e836d0065f98deb",
+  "/root/cain-studio-platform/cain/organism/cycle.py": "1ae9986f93b269e466b5506cb5cb59ed0357ba6a954a7e46c66a1e3f6e66d8ee",
+  "/root/cain-studio-platform/cain/organism/registry.py": "4d5338da064b9222ce2b98fa063f74c7f19d07a2858239c906d7566c203ed4c9",
+  "/root/cain-studio-platform/cain/organism/activation.py": "b267efdc7c5628eeb4b313fa4807426d87a042323e98ccb5d9b69fc737ad3baa",
+  "/root/cain-studio-platform/cain/organism/evidence.py": "959cfb9a19e27a1f63d17673c5d28ca9e40e7483da666b4ad06f64014b8516fc",
+  "cain/acx/normalizer.py": "b7b24a376267067d7a4c6229c4cf5f04fbeb4e9ae45d48693883fca978cc4686",
+  "cain/acx/dataset.py": "9370f606081950bbd154f876f80956021dc517b7b09575f10e0174e9683719d5",
+  "cain/cain2027/e161/causal_dag_v3.py": "b8d5a74c5eb49890f11ab1cdee65ec31ade95c671922dc35282b7e742e05c07d"
+ },
+ "generations": [
+  {
+   "id": "G1",
+   "question": "Can the single worst measured surface gap be closed at equal budget?"
+  },
+  {
+   "id": "G2",
+   "question": "Does a second, independently measured gap yield a second inherited capability?"
+  },
+  {
+   "id": "G3",
+   "question": "Does the third measured gap still yield a verified capability?"
+  }
+ ],
+ "gap_pools": {
+  "spelled": [
+   "C_NONE",
+   "C_SPELLED",
+   "C_SPELLED_UNIT",
+   "C_STRIP"
+  ],
+  "per_cent": [
+   "C_NONE",
+   "C_UNIT",
+   "C_STRIP"
+  ],
+  "pct_word": [
+   "C_NONE",
+   "C_UNIT",
+   "C_STRIP"
+  ],
+  "out_of_100": [
+   "C_NONE",
+   "C_OUT100",
+   "C_OUT100_UNIT",
+   "C_STRIP"
+  ]
+ },
+ "hypotheses": {
+  "H1_discovery_and_inheritance": ">=2 capabilities admitted by gates, each with dev and verification gains",
+  "H2_composition": "the inherited stack beats every individual component on the compose family by >=2pp",
+  "H3_transfer": "the inherited stack beats the seed by >=10pp on the unseen mixed family, both salts",
+  "H4_RSI1": "holdout mean accuracy is non-decreasing across G0..G3 and G3-G0 >= 5pp",
+  "H5_RSI2": "the value-of-information policy finds a verified capability in fewer candidate measurements than the fixed policy",
+  "H6_RSI3": "a gate-aware policy v2 finds a verified capability in <= the measurements of the winning v1 policy",
+  "H7_continuity": "after a registry restart, mechanisms and chain are identical and accuracy replays",
+  "H8_activation": "the inherited capability is applied only through MCPGate+JIT; all four negative controls refuse"
+ },
+ "decision_rule": "A capability is inherited only if every gate passes. A hypothesis is SUPPORTED only if its stated rule holds on the recorded rows.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+}

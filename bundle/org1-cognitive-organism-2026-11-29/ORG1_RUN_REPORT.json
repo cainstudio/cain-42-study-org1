@@ -1,0 +1,1136 @@
+{
+ "schema": "cain42.org1.run_report.v1",
+ "evolution": "ORG-1",
+ "generated_at": "2026-11-29T13:54:57Z",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "thresholds": {
+  "min_gain_dev": 0.05,
+  "min_gain_verify": 0.05,
+  "max_regression": 0.02,
+  "alpha": 0.05,
+  "dev_rows": 220,
+  "verify_rows": 180,
+  "holdout_rows": 160
+ },
+ "generations": [
+  {
+   "generation": "G1",
+   "question": "Can the single worst measured surface gap be closed at equal budget?",
+   "gap_family": "spelled",
+   "inherited": [],
+   "base_dev": 0.5954545454545455,
+   "base_verify": 0.5888888888888889,
+   "candidates": [
+    {
+     "candidate": "C_NONE",
+     "mechanisms": [],
+     "dev_accuracy": 0.5954545454545455,
+     "dev_gain": 0.0,
+     "dev_original": 0.8909090909090909,
+     "dev_original_delta": 0.0
+    },
+    {
+     "candidate": "C_SPELLED",
+     "mechanisms": [
+      "spelled_pct"
+     ],
+     "dev_accuracy": 0.8772727272727273,
+     "dev_gain": 0.28181818181818186,
+     "dev_original": 0.8909090909090909,
+     "dev_original_delta": 0.0
+    },
+    {
+     "candidate": "C_SPELLED_UNIT",
+     "mechanisms": [
+      "spelled_pct",
+      "unit_canon"
+     ],
+     "dev_accuracy": 0.8772727272727273,
+     "dev_gain": 0.28181818181818186,
+     "dev_original": 0.8909090909090909,
+     "dev_original_delta": 0.0
+    },
+    {
+     "candidate": "C_STRIP",
+     "mechanisms": [
+      "strip_unit"
+     ],
+     "dev_accuracy": 0.5954545454545455,
+     "dev_gain": 0.0,
+     "dev_original": 0.8909090909090909,
+     "dev_original_delta": 0.0
+    }
+   ],
+   "chosen": "C_SPELLED",
+   "admitted": true,
+   "verify_accuracy": 0.7777777777777778,
+   "verify_gain": 0.18888888888888888,
+   "mcnemar": {
+    "lost": 13,
+    "gained": 47,
+    "n_discordant": 60,
+    "p_one_sided": 6.073354011478654e-06
+   },
+   "regression": 0.0,
+   "gates": {
+    "dev_gain": {
+     "value": 0.2818,
+     "passed": true
+    },
+    "verify_gain": {
+     "value": 0.1889,
+     "passed": true
+    },
+    "mcnemar": {
+     "lost": 13,
+     "gained": 47,
+     "n_discordant": 60,
+     "p_one_sided": 6.073354011478654e-06,
+     "passed": true
+    },
+    "no_regression": {
+     "value": 0.0,
+     "passed": true
+    }
+   },
+   "passed": true,
+   "capability_id": "ORG1-C_SPELLED-G1",
+   "decision": "INHERITED",
+   "diagnosis_dev": {
+    "original": 0.8909,
+    "per_cent": 0.6318,
+    "pct_word": 0.6182,
+    "out_of_100": 0.6364,
+    "spelled": 0.5955
+   },
+   "measured_worst_family": "spelled"
+  },
+  {
+   "generation": "G2",
+   "question": "Does a second, independently measured gap yield a second inherited capability?",
+   "gap_family": "pct_word",
+   "inherited": [
+    "spelled_pct"
+   ],
+   "base_dev": 0.6181818181818182,
+   "base_verify": 0.5944444444444444,
+   "candidates": [
+    {
+     "candidate": "C_NONE",
+     "mechanisms": [],
+     "dev_accuracy": 0.6181818181818182,
+     "dev_gain": 0.0,
+     "dev_original": 0.8909090909090909,
+     "dev_original_delta": 0.0
+    },
+    {
+     "candidate": "C_UNIT",
+     "mechanisms": [
+      "unit_canon"
+     ],
+     "dev_accuracy": 0.9136363636363637,
+     "dev_gain": 0.2954545454545455,
+     "dev_original": 0.8909090909090909,
+     "dev_original_delta": 0.0
+    },
+    {
+     "candidate": "C_STRIP",
+     "mechanisms": [
+      "strip_unit"
+     ],
+     "dev_accuracy": 0.6181818181818182,
+     "dev_gain": 0.0,
+     "dev_original": 0.8909090909090909,
+     "dev_original_delta": 0.0
+    }
+   ],
+   "chosen": "C_UNIT",
+   "admitted": true,
+   "verify_accuracy": 0.7833333333333333,
+   "verify_gain": 0.18888888888888888,
+   "mcnemar": {
+    "lost": 15,
+    "gained": 49,
+    "n_discordant": 64,
+    "p_one_sided": 1.2182286081466635e-05
+   },
+   "regression": 0.0,
+   "gates": {
+    "dev_gain": {
+     "value": 0.2955,
+     "passed": true
+    },
+    "verify_gain": {
+     "value": 0.1889,
+     "passed": true
+    },
+    "mcnemar": {
+     "lost": 15,
+     "gained": 49,
+     "n_discordant": 64,
+     "p_one_sided": 1.2182286081466635e-05,
+     "passed": true
+    },
+    "no_regression": {
+     "value": 0.0,
+     "passed": true
+    }
+   },
+   "passed": true,
+   "capability_id": "ORG1-C_UNIT-G2",
+   "decision": "INHERITED",
+   "diagnosis_dev": {
+    "original": 0.8909,
+    "per_cent": 0.6318,
+    "pct_word": 0.6182,
+    "out_of_100": 0.6364,
+    "spelled": 0.8773
+   },
+   "measured_worst_family": "pct_word"
+  }
+ ],
+ "rejected_candidates": [],
+ "composition": {
+  "families": [
+   "per_cent",
+   "out_of_100",
+   "spelled"
+  ],
+  "split": "verify",
+  "table": {
+   "seed_only": 0.5907,
+   "unit_only": 0.7296,
+   "spelled_only": 0.6537,
+   "inherited": 0.7926
+  },
+  "composition_present": true,
+  "beats_best_component_by_2pp": true,
+  "verdict": "SUPPORTED"
+ },
+ "transfer": {
+  "family": "mixed",
+  "holdout": {
+   "primary": {
+    "seed": 0.6375,
+    "inherited": 0.8938,
+    "gain": 0.2563,
+    "n": 160
+   },
+   "replication": {
+    "seed": 0.6,
+    "inherited": 0.8688,
+    "gain": 0.2688,
+    "n": 160
+   }
+  },
+  "verdict": "SUPPORTED"
+ },
+ "rsi1": {
+  "level": "RSI-1 (first-order capability improvement)",
+  "holdout_mean_accuracy_by_generation": {
+   "primary": {
+    "G0": 0.6648,
+    "G1": 0.7063,
+    "G2": 0.8258,
+    "G3": 0.8258
+   },
+   "replication": {
+    "G0": 0.6555,
+    "G1": 0.6992,
+    "G2": 0.8391,
+    "G3": 0.8391
+   }
+  },
+  "monotone_non_decreasing": true,
+  "G3_minus_G0": {
+   "primary": 0.161,
+   "replication": 0.1836
+  },
+  "verdict": "SUPPORTED",
+  "note": "mean over the eight surface families the capability targets (includes two held-out notations)"
+ },
+ "rsi2": {
+  "level": "RSI-2 (improve the process that discovers capabilities)",
+  "family": "ratio_colon",
+  "fixed": {
+   "policy": "FIXED",
+   "candidate": "C_COLON",
+   "mechanisms": [
+    "colon_ratio"
+   ],
+   "dev": 0.9045454545454545,
+   "evaluations": 6,
+   "trace": [
+    {
+     "candidate": "C_STRIP",
+     "dev": 0.65,
+     "delta": 0.0
+    },
+    {
+     "candidate": "C_IN100",
+     "dev": 0.65,
+     "delta": 0.0
+    },
+    {
+     "candidate": "C_IN100_UNIT",
+     "dev": 0.65,
+     "delta": 0.0
+    },
+    {
+     "candidate": "C_DECIMAL",
+     "dev": 0.65,
+     "delta": 0.0
+    },
+    {
+     "candidate": "C_DECIMAL_UNIT",
+     "dev": 0.65,
+     "delta": 0.0
+    },
+    {
+     "candidate": "C_COLON",
+     "dev": 0.9045454545454545,
+     "delta": 0.2545454545454545
+    }
+   ],
+   "verify_gain": 0.1778,
+   "mcnemar": {
+    "lost": 18,
+    "gained": 50,
+    "n_discordant": 68,
+    "p_one_sided": 6.541938077099227e-05
+   },
+   "verified": true
+  },
+  "voi": {
+   "policy": "VOI",
+   "candidate": "C_COLON",
+   "mechanisms": [
+    "colon_ratio"
+   ],
+   "dev": 0.9045454545454545,
+   "evaluations": 1,
+   "trace": [
+    {
+     "candidate": "C_COLON",
+     "dev": 0.9045454545454545,
+     "delta": 0.2545454545454545,
+     "failure_triggers": 235
+    }
+   ],
+   "failure_trigger_counts": {
+    "C_STRIP": 0,
+    "C_IN100": 0,
+    "C_IN100_UNIT": 0,
+    "C_DECIMAL": 0,
+    "C_DECIMAL_UNIT": 0,
+    "C_COLON": 235
+   },
+   "verify_gain": 0.1778,
+   "mcnemar": {
+    "lost": 18,
+    "gained": 50,
+    "n_discordant": 68,
+    "p_one_sided": 6.541938077099227e-05
+   },
+   "verified": true
+  },
+  "evaluations_saved": 5,
+  "verdict": "SUPPORTED",
+  "note": "both policies pay the same DEV_ROWS per candidate evaluation; only the order differs",
+  "admitted_mechanisms": [
+   "colon_ratio"
+  ]
+ },
+ "rsi3": {
+  "level": "RSI-3 (improve the process that improves the improvement process)",
+  "family": "pct_phrase",
+  "input_policy": "VOI",
+  "p1": {
+   "policy": "VOI",
+   "candidate": "C_PEREVERY",
+   "mechanisms": [
+    "per_every_hundred"
+   ],
+   "dev": 0.8863636363636364,
+   "evaluations": 1,
+   "trace": [
+    {
+     "candidate": "C_PEREVERY",
+     "dev": 0.8863636363636364,
+     "delta": 0.2727272727272727,
+     "failure_triggers": 291
+    }
+   ],
+   "failure_trigger_counts": {
+    "C_STRIP": 0,
+    "C_IN100": 0,
+    "C_IN100_UNIT": 0,
+    "C_DECIMAL": 0,
+    "C_DECIMAL_UNIT": 0,
+    "C_COLON": 0,
+    "C_PEREVERY": 291
+   },
+   "verify_gain": 0.1667,
+   "mcnemar": {
+    "lost": 15,
+    "gained": 45,
+    "n_discordant": 60,
+    "p_one_sided": 6.725704046424766e-05
+   },
+   "verified": true
+  },
+  "p2": {
+   "policy": "VOI_V2",
+   "candidate": "C_PEREVERY",
+   "mechanisms": [
+    "per_every_hundred"
+   ],
+   "policy_evals": 1,
+   "trace": [
+    {
+     "candidate": "C_PEREVERY",
+     "dev": 0.8863636363636364,
+     "delta": 0.2727272727272727
+    }
+   ],
+   "dev": 0.8863636363636364,
+   "verify_gain": 0.1667,
+   "mcnemar": {
+    "lost": 15,
+    "gained": 45,
+    "n_discordant": 60,
+    "p_one_sided": 6.725704046424766e-05
+   },
+   "verified": true
+  },
+  "p1_candidate_measurements": 1,
+  "p2_candidate_measurements": 1,
+  "verdict": "NOT_SUPPORTED",
+  "note": "single-step policy change tested on one fresh family; this is not longitudinal evidence of compounding meta-improvement"
+ },
+ "holdout": {
+  "primary": {
+   "original": {
+    "G0": 0.8875,
+    "G1": 0.8875,
+    "G2": 0.8875,
+    "G3": 0.8875,
+    "G4": 0.8875,
+    "FINAL": 0.8875
+   },
+   "per_cent": {
+    "G0": 0.675,
+    "G1": 0.675,
+    "G2": 0.9062,
+    "G3": 0.9062,
+    "G4": 0.9062,
+    "FINAL": 0.9062
+   },
+   "pct_word": {
+    "G0": 0.6188,
+    "G1": 0.6188,
+    "G2": 0.8875,
+    "G3": 0.8875,
+    "G4": 0.8875,
+    "FINAL": 0.8875
+   },
+   "out_of_100": {
+    "G0": 0.6562,
+    "G1": 0.6562,
+    "G2": 0.9,
+    "G3": 0.9,
+    "G4": 0.9,
+    "FINAL": 0.9
+   },
+   "spelled": {
+    "G0": 0.625,
+    "G1": 0.9187,
+    "G2": 0.9187,
+    "G3": 0.9187,
+    "G4": 0.9187,
+    "FINAL": 0.9187
+   },
+   "in_hundred": {
+    "G0": 0.6125,
+    "G1": 0.6125,
+    "G2": 0.875,
+    "G3": 0.875,
+    "G4": 0.875,
+    "FINAL": 0.875
+   },
+   "decimal": {
+    "G0": 0.8938,
+    "G1": 0.8938,
+    "G2": 0.8938,
+    "G3": 0.8938,
+    "G4": 0.8938,
+    "FINAL": 0.8938
+   },
+   "ratio_colon": {
+    "G0": 0.5938,
+    "G1": 0.5938,
+    "G2": 0.5938,
+    "G3": 0.5938,
+    "G4": 0.9062,
+    "FINAL": 0.9062
+   },
+   "pct_phrase": {
+    "G0": 0.625,
+    "G1": 0.625,
+    "G2": 0.625,
+    "G3": 0.625,
+    "G4": 0.8938,
+    "FINAL": 0.8938
+   },
+   "mixed": {
+    "G0": 0.6375,
+    "G1": 0.675,
+    "G2": 0.8938,
+    "G3": 0.8938,
+    "G4": 0.8938,
+    "FINAL": 0.8938
+   }
+  },
+  "replication": {
+   "original": {
+    "G0": 0.9313,
+    "G1": 0.9313,
+    "G2": 0.9313,
+    "G3": 0.9313,
+    "G4": 0.9313,
+    "FINAL": 0.9313
+   },
+   "per_cent": {
+    "G0": 0.5813,
+    "G1": 0.5813,
+    "G2": 0.9313,
+    "G3": 0.9313,
+    "G4": 0.9313,
+    "FINAL": 0.9313
+   },
+   "pct_word": {
+    "G0": 0.6312,
+    "G1": 0.6312,
+    "G2": 0.8812,
+    "G3": 0.8812,
+    "G4": 0.8812,
+    "FINAL": 0.8812
+   },
+   "out_of_100": {
+    "G0": 0.6062,
+    "G1": 0.6062,
+    "G2": 0.8938,
+    "G3": 0.8938,
+    "G4": 0.8938,
+    "FINAL": 0.8938
+   },
+   "spelled": {
+    "G0": 0.6,
+    "G1": 0.9187,
+    "G2": 0.9062,
+    "G3": 0.9062,
+    "G4": 0.9062,
+    "FINAL": 0.9062
+   },
+   "in_hundred": {
+    "G0": 0.625,
+    "G1": 0.625,
+    "G2": 0.8812,
+    "G3": 0.8812,
+    "G4": 0.8812,
+    "FINAL": 0.8812
+   },
+   "decimal": {
+    "G0": 0.9437,
+    "G1": 0.9437,
+    "G2": 0.9437,
+    "G3": 0.9437,
+    "G4": 0.9437,
+    "FINAL": 0.9437
+   },
+   "ratio_colon": {
+    "G0": 0.65,
+    "G1": 0.65,
+    "G2": 0.65,
+    "G3": 0.65,
+    "G4": 0.9,
+    "FINAL": 0.9
+   },
+   "pct_phrase": {
+    "G0": 0.6375,
+    "G1": 0.6375,
+    "G2": 0.6375,
+    "G3": 0.6375,
+    "G4": 0.9437,
+    "FINAL": 0.9437
+   },
+   "mixed": {
+    "G0": 0.6,
+    "G1": 0.6312,
+    "G2": 0.8688,
+    "G3": 0.8688,
+    "G4": 0.8688,
+    "FINAL": 0.8688
+   }
+  }
+ },
+ "continuity": {
+  "capabilities_before": 5,
+  "capabilities_after": 5,
+  "mechanisms_identical": true,
+  "chain_valid": true,
+  "chain_entries": 5,
+  "replay_accuracy_identical": true,
+  "accuracy": 0.9,
+  "verdict": "SUPPORTED"
+ },
+ "activation": {
+  "capability": "ORG1-UNION-FINAL",
+  "tasks": 40,
+  "correct": 36,
+  "accuracy": 0.9,
+  "allowed": {
+   "attempted": 80,
+   "executed": 80,
+   "refused": 0,
+   "refusal_kinds": {},
+   "tool": "cain.capability.apply",
+   "tenant": "cain42-org1",
+   "latency_us": {
+    "p50": 5424.28,
+    "p95": 6070.37,
+    "max": 2248705.7
+   },
+   "trace_entries": 80
+  },
+  "deny_unlisted_tool": "AUTHORIZATION_REFUSED",
+  "replay_control": "REPLAY_REFUSED",
+  "revocation_control": "CAPABILITY_NOT_ACTIVE",
+  "budget_control": {
+   "executed": 2,
+   "cap": 2,
+   "outcome": "FAIL_CLOSED"
+  },
+  "verdict": "SUPPORTED",
+  "offline_accuracy_same_rows": 0.9,
+  "matches_offline": true,
+  "sample_trace": null
+ },
+ "baseline_dev": {
+  "original": {
+   "accuracy": 0.8909,
+   "n": 220
+  },
+  "per_cent": {
+   "accuracy": 0.6318,
+   "n": 220
+  },
+  "pct_word": {
+   "accuracy": 0.6182,
+   "n": 220
+  },
+  "out_of_100": {
+   "accuracy": 0.6364,
+   "n": 220
+  },
+  "spelled": {
+   "accuracy": 0.5955,
+   "n": 220
+  },
+  "in_hundred": {
+   "accuracy": 0.5773,
+   "n": 220
+  },
+  "decimal": {
+   "accuracy": 0.9045,
+   "n": 220
+  },
+  "mixed": {
+   "accuracy": 0.5955,
+   "n": 220
+  }
+ },
+ "stopped_early": [
+  {
+   "generation": "G3",
+   "reason": "no measured surface gap remains",
+   "dev": {
+    "original": 0.8909,
+    "per_cent": 0.9273,
+    "pct_word": 0.9136,
+    "out_of_100": 0.8955,
+    "spelled": 0.8773
+   }
+  }
+ ],
+ "adversarial": {
+  "answer_leakage": {
+   "checked_pure_unary": true,
+   "checked_no_data_or_solver_import": true,
+   "passed": true,
+   "detail": "every mechanism takes one string and returns a string; the capability module imports neither the dataset nor the solver"
+  },
+  "equal_compute": {
+   "dev_rows_per_candidate": 220,
+   "verify_rows": 180,
+   "passed": true,
+   "detail": "every candidate is scored on the identical rows, so the comparison is compute-matched"
+  },
+  "label_shuffle_control": {
+   "real_accuracy": 0.8938,
+   "shuffled_accuracy": 0.5188,
+   "passed": true,
+   "detail": "with identical predictions against cyclically permuted truths the score must collapse; it does not if the harness is leaking labels"
+  },
+  "replication_direction": {
+   "per_salt_gain_positive": {
+    "primary": true,
+    "replication": true
+   },
+   "passed": true,
+   "detail": "both committed holdout salts must move in the same direction"
+  },
+  "negative_controls": {
+   "not_selected": [
+    "C_NONE",
+    "C_SPELLED_UNIT",
+    "C_STRIP"
+   ],
+   "rejected": [],
+   "detail": "every evaluated-but-unselected candidate (including the lossy strip-unit control) is recorded, not hidden"
+  },
+  "evaluation_independence": {
+   "external_review": "NOT OBTAINED",
+   "independent_replication": "NOT OBTAINED",
+   "verifier": "record-level; re-executes capabilities and recomputes aggregates; does not re-run E161"
+  },
+  "model_calls": 0,
+  "weights_changed": 0,
+  "verdict": "SUPPORTED"
+ },
+ "hypotheses": {
+  "H1_discovery_and_inheritance": {
+   "verdict": "SUPPORTED",
+   "capabilities": [
+    {
+     "id": "ORG1-C_SPELLED-G1",
+     "mechanisms": [
+      "spelled_pct"
+     ],
+     "generation": 1
+    },
+    {
+     "id": "ORG1-C_UNIT-G2",
+     "mechanisms": [
+      "unit_canon"
+     ],
+     "generation": 2
+    },
+    {
+     "id": "ORG1-RSI2-C_COLON-META",
+     "mechanisms": [
+      "colon_ratio"
+     ],
+     "generation": 4
+    },
+    {
+     "id": "ORG1-RSI3-C_PEREVERY-META",
+     "mechanisms": [
+      "per_every_hundred"
+     ],
+     "generation": 5
+    },
+    {
+     "id": "ORG1-UNION-FINAL",
+     "mechanisms": [
+      "spelled_pct",
+      "unit_canon",
+      "colon_ratio",
+      "per_every_hundred"
+     ],
+     "generation": 5
+    }
+   ]
+  },
+  "H2_composition": {
+   "families": [
+    "per_cent",
+    "out_of_100",
+    "spelled"
+   ],
+   "split": "verify",
+   "table": {
+    "seed_only": 0.5907,
+    "unit_only": 0.7296,
+    "spelled_only": 0.6537,
+    "inherited": 0.7926
+   },
+   "composition_present": true,
+   "beats_best_component_by_2pp": true,
+   "verdict": "SUPPORTED"
+  },
+  "H3_transfer": {
+   "family": "mixed",
+   "holdout": {
+    "primary": {
+     "seed": 0.6375,
+     "inherited": 0.8938,
+     "gain": 0.2563,
+     "n": 160
+    },
+    "replication": {
+     "seed": 0.6,
+     "inherited": 0.8688,
+     "gain": 0.2688,
+     "n": 160
+    }
+   },
+   "verdict": "SUPPORTED"
+  },
+  "H4_RSI1": {
+   "level": "RSI-1 (first-order capability improvement)",
+   "holdout_mean_accuracy_by_generation": {
+    "primary": {
+     "G0": 0.6648,
+     "G1": 0.7063,
+     "G2": 0.8258,
+     "G3": 0.8258
+    },
+    "replication": {
+     "G0": 0.6555,
+     "G1": 0.6992,
+     "G2": 0.8391,
+     "G3": 0.8391
+    }
+   },
+   "monotone_non_decreasing": true,
+   "G3_minus_G0": {
+    "primary": 0.161,
+    "replication": 0.1836
+   },
+   "verdict": "SUPPORTED",
+   "note": "mean over the eight surface families the capability targets (includes two held-out notations)"
+  },
+  "H5_RSI2": {
+   "level": "RSI-2 (improve the process that discovers capabilities)",
+   "family": "ratio_colon",
+   "fixed": {
+    "policy": "FIXED",
+    "candidate": "C_COLON",
+    "mechanisms": [
+     "colon_ratio"
+    ],
+    "dev": 0.9045454545454545,
+    "evaluations": 6,
+    "trace": [
+     {
+      "candidate": "C_STRIP",
+      "dev": 0.65,
+      "delta": 0.0
+     },
+     {
+      "candidate": "C_IN100",
+      "dev": 0.65,
+      "delta": 0.0
+     },
+     {
+      "candidate": "C_IN100_UNIT",
+      "dev": 0.65,
+      "delta": 0.0
+     },
+     {
+      "candidate": "C_DECIMAL",
+      "dev": 0.65,
+      "delta": 0.0
+     },
+     {
+      "candidate": "C_DECIMAL_UNIT",
+      "dev": 0.65,
+      "delta": 0.0
+     },
+     {
+      "candidate": "C_COLON",
+      "dev": 0.9045454545454545,
+      "delta": 0.2545454545454545
+     }
+    ],
+    "verify_gain": 0.1778,
+    "mcnemar": {
+     "lost": 18,
+     "gained": 50,
+     "n_discordant": 68,
+     "p_one_sided": 6.541938077099227e-05
+    },
+    "verified": true
+   },
+   "voi": {
+    "policy": "VOI",
+    "candidate": "C_COLON",
+    "mechanisms": [
+     "colon_ratio"
+    ],
+    "dev": 0.9045454545454545,
+    "evaluations": 1,
+    "trace": [
+     {
+      "candidate": "C_COLON",
+      "dev": 0.9045454545454545,
+      "delta": 0.2545454545454545,
+      "failure_triggers": 235
+     }
+    ],
+    "failure_trigger_counts": {
+     "C_STRIP": 0,
+     "C_IN100": 0,
+     "C_IN100_UNIT": 0,
+     "C_DECIMAL": 0,
+     "C_DECIMAL_UNIT": 0,
+     "C_COLON": 235
+    },
+    "verify_gain": 0.1778,
+    "mcnemar": {
+     "lost": 18,
+     "gained": 50,
+     "n_discordant": 68,
+     "p_one_sided": 6.541938077099227e-05
+    },
+    "verified": true
+   },
+   "evaluations_saved": 5,
+   "verdict": "SUPPORTED",
+   "note": "both policies pay the same DEV_ROWS per candidate evaluation; only the order differs",
+   "admitted_mechanisms": [
+    "colon_ratio"
+   ]
+  },
+  "H6_RSI3": {
+   "level": "RSI-3 (improve the process that improves the improvement process)",
+   "family": "pct_phrase",
+   "input_policy": "VOI",
+   "p1": {
+    "policy": "VOI",
+    "candidate": "C_PEREVERY",
+    "mechanisms": [
+     "per_every_hundred"
+    ],
+    "dev": 0.8863636363636364,
+    "evaluations": 1,
+    "trace": [
+     {
+      "candidate": "C_PEREVERY",
+      "dev": 0.8863636363636364,
+      "delta": 0.2727272727272727,
+      "failure_triggers": 291
+     }
+    ],
+    "failure_trigger_counts": {
+     "C_STRIP": 0,
+     "C_IN100": 0,
+     "C_IN100_UNIT": 0,
+     "C_DECIMAL": 0,
+     "C_DECIMAL_UNIT": 0,
+     "C_COLON": 0,
+     "C_PEREVERY": 291
+    },
+    "verify_gain": 0.1667,
+    "mcnemar": {
+     "lost": 15,
+     "gained": 45,
+     "n_discordant": 60,
+     "p_one_sided": 6.725704046424766e-05
+    },
+    "verified": true
+   },
+   "p2": {
+    "policy": "VOI_V2",
+    "candidate": "C_PEREVERY",
+    "mechanisms": [
+     "per_every_hundred"
+    ],
+    "policy_evals": 1,
+    "trace": [
+     {
+      "candidate": "C_PEREVERY",
+      "dev": 0.8863636363636364,
+      "delta": 0.2727272727272727
+     }
+    ],
+    "dev": 0.8863636363636364,
+    "verify_gain": 0.1667,
+    "mcnemar": {
+     "lost": 15,
+     "gained": 45,
+     "n_discordant": 60,
+     "p_one_sided": 6.725704046424766e-05
+    },
+    "verified": true
+   },
+   "p1_candidate_measurements": 1,
+   "p2_candidate_measurements": 1,
+   "verdict": "NOT_SUPPORTED",
+   "note": "single-step policy change tested on one fresh family; this is not longitudinal evidence of compounding meta-improvement"
+  },
+  "H7_continuity": {
+   "capabilities_before": 5,
+   "capabilities_after": 5,
+   "mechanisms_identical": true,
+   "chain_valid": true,
+   "chain_entries": 5,
+   "replay_accuracy_identical": true,
+   "accuracy": 0.9,
+   "verdict": "SUPPORTED"
+  },
+  "H8_activation": {
+   "verdict": "SUPPORTED",
+   "accuracy": 0.9
+  },
+  "H9_adversarial_evaluation": {
+   "answer_leakage": {
+    "checked_pure_unary": true,
+    "checked_no_data_or_solver_import": true,
+    "passed": true,
+    "detail": "every mechanism takes one string and returns a string; the capability module imports neither the dataset nor the solver"
+   },
+   "equal_compute": {
+    "dev_rows_per_candidate": 220,
+    "verify_rows": 180,
+    "passed": true,
+    "detail": "every candidate is scored on the identical rows, so the comparison is compute-matched"
+   },
+   "label_shuffle_control": {
+    "real_accuracy": 0.8938,
+    "shuffled_accuracy": 0.5188,
+    "passed": true,
+    "detail": "with identical predictions against cyclically permuted truths the score must collapse; it does not if the harness is leaking labels"
+   },
+   "replication_direction": {
+    "per_salt_gain_positive": {
+     "primary": true,
+     "replication": true
+    },
+    "passed": true,
+    "detail": "both committed holdout salts must move in the same direction"
+   },
+   "negative_controls": {
+    "not_selected": [
+     "C_NONE",
+     "C_SPELLED_UNIT",
+     "C_STRIP"
+    ],
+    "rejected": [],
+    "detail": "every evaluated-but-unselected candidate (including the lossy strip-unit control) is recorded, not hidden"
+   },
+   "evaluation_independence": {
+    "external_review": "NOT OBTAINED",
+    "independent_replication": "NOT OBTAINED",
+    "verifier": "record-level; re-executes capabilities and recomputes aggregates; does not re-run E161"
+   },
+   "model_calls": 0,
+   "weights_changed": 0,
+   "verdict": "SUPPORTED"
+  }
+ },
+ "verdict": "ORGANISM_CYCLE_VERIFIED",
+ "summary": {
+  "generations_executed": 5,
+  "capabilities_inherited": 5,
+  "mechanisms_final": [
+   "spelled_pct",
+   "unit_canon",
+   "colon_ratio",
+   "per_every_hundred"
+  ],
+  "rsi1": "SUPPORTED",
+  "rsi2": "SUPPORTED",
+  "rsi3": "NOT_SUPPORTED",
+  "transfer": "SUPPORTED",
+  "continuity": "SUPPORTED",
+  "activation": "SUPPORTED",
+  "model_calls": 0,
+  "weights_changed": 0,
+  "wall_seconds": 73.23
+ },
+ "gates": [
+  {
+   "gate": "A_architectural_integration",
+   "verdict": "PASS",
+   "detail": "one executable path: observe -> discover -> experiment -> verify -> inherit -> compose -> transfer -> meta -> activate"
+  },
+  {
+   "gate": "B_gap_detection",
+   "verdict": "PASS",
+   "detail": "['spelled', 'pct_word']"
+  },
+  {
+   "gate": "C_capability_factory",
+   "verdict": "PASS",
+   "detail": "declared executable candidate grammar evaluated at equal budget"
+  },
+  {
+   "gate": "D_capability_validation",
+   "verdict": "PASS",
+   "detail": "2 admitted by pre-registered gates"
+  },
+  {
+   "gate": "E_inheritance_registration",
+   "verdict": "PASS",
+   "detail": "5 verified capabilities, chain valid=True"
+  },
+  {
+   "gate": "F_inherited_reuse",
+   "verdict": "PASS",
+   "detail": "generation 2 started from generation 1's inherited mechanisms"
+  },
+  {
+   "gate": "G_composition",
+   "verdict": "SUPPORTED",
+   "detail": "{'seed_only': 0.5907, 'unit_only': 0.7296, 'spelled_only': 0.6537, 'inherited': 0.7926}"
+  },
+  {
+   "gate": "H_transfer",
+   "verdict": "SUPPORTED",
+   "detail": "{'primary': 0.2563, 'replication': 0.2688}"
+  },
+  {
+   "gate": "I_first_order",
+   "verdict": "SUPPORTED",
+   "detail": "{'primary': 0.161, 'replication': 0.1836}"
+  },
+  {
+   "gate": "J_second_order",
+   "verdict": "SUPPORTED",
+   "detail": "candidate measurements saved=5"
+  },
+  {
+   "gate": "K_third_order",
+   "verdict": "NOT_SUPPORTED",
+   "detail": "single-step policy change on one fresh family; NOT longitudinal meta-improvement"
+  },
+  {
+   "gate": "L_persistent_continuity",
+   "verdict": "SUPPORTED",
+   "detail": "entries=5"
+  },
+  {
+   "gate": "M_collective_intelligence",
+   "verdict": "NOT_TESTED",
+   "detail": "this campaign is single-lineage; collective comparison is carried by the separate collective studies and was not re-run here"
+  },
+  {
+   "gate": "N_governance",
+   "verdict": "PASS",
+   "detail": "MCPGate allowlist, single-use JIT, replay, revocation and budget controls all refused as required"
+  },
+  {
+   "gate": "O_independent_verifiability",
+   "verdict": "PASS",
+   "detail": "standalone verifier re-executes capabilities and recomputes aggregates without importing CAIN; not external review"
+  },
+  {
+   "gate": "P_publication",
+   "verdict": "PENDING_PUBLICATION",
+   "detail": "set by scripts/evolution_org1/publish_org1.py after the live check"
+  }
+ ],
+ "starting_commit": "369acb1f6b3c47d00bd29d371deac6c45597e9c0"
+}

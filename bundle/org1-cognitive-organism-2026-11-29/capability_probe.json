@@ -1,0 +1,710 @@
+[
+ {
+  "candidate": "C_NONE",
+  "mechanisms": [],
+  "raw": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two per cent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three per cent. The marginal likelihood of smoking is 29 per cent. Given nonsmokers, the likelihood of high tar deposit is 34 per cent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 per cent. Given smokers, the likelihood of high tar deposit is 70 out of 100. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 out of 100.",
+  "transformed": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two per cent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three per cent. The marginal likelihood of smoking is 29 per cent. Given nonsmokers, the likelihood of high tar deposit is 34 per cent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 per cent. Given smokers, the likelihood of high tar deposit is 70 out of 100. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 out of 100."
+ },
+ {
+  "candidate": "C_NONE",
+  "mechanisms": [],
+  "raw": "The likelihood of manager signing the termination letter and employee being fired is thirteen per cent. The likelihood of manager not signing the termination letter and employee being fired is 57 out of 100. The marginal likelihood of manager signing the termination letter is 29 per cent.",
+  "transformed": "The likelihood of manager signing the termination letter and employee being fired is thirteen per cent. The likelihood of manager not signing the termination letter and employee being fired is 57 out of 100. The marginal likelihood of manager signing the termination letter is 29 per cent."
+ },
+ {
+  "candidate": "C_NONE",
+  "mechanisms": [],
+  "raw": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private.",
+  "transformed": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private."
+ },
+ {
+  "candidate": "C_NONE",
+  "mechanisms": [],
+  "raw": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 out of 100. Given captains who release prisoners, the likelihood of the prisoner's death is 34 per cent.",
+  "transformed": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 out of 100. Given captains who release prisoners, the likelihood of the prisoner's death is 34 per cent."
+ },
+ {
+  "candidate": "C_NONE",
+  "mechanisms": [],
+  "raw": "Given people who have a sister, the likelihood of the prisoner's death is 68 out of 100. Given people who do not have a sister, the likelihood of the prisoner's death is 26 per cent.",
+  "transformed": "Given people who have a sister, the likelihood of the prisoner's death is 68 out of 100. Given people who do not have a sister, the likelihood of the prisoner's death is 26 per cent."
+ },
+ {
+  "candidate": "C_NONE",
+  "mechanisms": [],
+  "raw": "Given people considered unattractive, the likelihood of talent is 83 out of 100. Given people considered attractive, the likelihood of talent is eighty-three per cent. The marginal likelihood of attractive appearance is 94 per cent.",
+  "transformed": "Given people considered unattractive, the likelihood of talent is 83 out of 100. Given people considered attractive, the likelihood of talent is eighty-three per cent. The marginal likelihood of attractive appearance is 94 per cent."
+ },
+ {
+  "candidate": "C_UNIT",
+  "mechanisms": [
+   "unit_canon"
+  ],
+  "raw": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two per cent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three per cent. The marginal likelihood of smoking is 29 per cent. Given nonsmokers, the likelihood of high tar deposit is 34 per cent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 per cent. Given smokers, the likelihood of high tar deposit is 70 out of 100. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 out of 100.",
+  "transformed": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two percent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three percent. The marginal likelihood of smoking is 29 percent. Given nonsmokers, the likelihood of high tar deposit is 34 percent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 percent. Given smokers, the likelihood of high tar deposit is 70 percent. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 percent."
+ },
+ {
+  "candidate": "C_UNIT",
+  "mechanisms": [
+   "unit_canon"
+  ],
+  "raw": "The likelihood of manager signing the termination letter and employee being fired is thirteen per cent. The likelihood of manager not signing the termination letter and employee being fired is 57 out of 100. The marginal likelihood of manager signing the termination letter is 29 per cent.",
+  "transformed": "The likelihood of manager signing the termination letter and employee being fired is thirteen percent. The likelihood of manager not signing the termination letter and employee being fired is 57 percent. The marginal likelihood of manager signing the termination letter is 29 percent."
+ },
+ {
+  "candidate": "C_UNIT",
+  "mechanisms": [
+   "unit_canon"
+  ],
+  "raw": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private.",
+  "transformed": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private."
+ },
+ {
+  "candidate": "C_UNIT",
+  "mechanisms": [
+   "unit_canon"
+  ],
+  "raw": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 out of 100. Given captains who release prisoners, the likelihood of the prisoner's death is 34 per cent.",
+  "transformed": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 percent. Given captains who release prisoners, the likelihood of the prisoner's death is 34 percent."
+ },
+ {
+  "candidate": "C_UNIT",
+  "mechanisms": [
+   "unit_canon"
+  ],
+  "raw": "Given people who have a sister, the likelihood of the prisoner's death is 68 out of 100. Given people who do not have a sister, the likelihood of the prisoner's death is 26 per cent.",
+  "transformed": "Given people who have a sister, the likelihood of the prisoner's death is 68 percent. Given people who do not have a sister, the likelihood of the prisoner's death is 26 percent."
+ },
+ {
+  "candidate": "C_UNIT",
+  "mechanisms": [
+   "unit_canon"
+  ],
+  "raw": "Given people considered unattractive, the likelihood of talent is 83 out of 100. Given people considered attractive, the likelihood of talent is eighty-three per cent. The marginal likelihood of attractive appearance is 94 per cent.",
+  "transformed": "Given people considered unattractive, the likelihood of talent is 83 percent. Given people considered attractive, the likelihood of talent is eighty-three percent. The marginal likelihood of attractive appearance is 94 percent."
+ },
+ {
+  "candidate": "C_STRIP",
+  "mechanisms": [
+   "strip_unit"
+  ],
+  "raw": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two per cent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three per cent. The marginal likelihood of smoking is 29 per cent. Given nonsmokers, the likelihood of high tar deposit is 34 per cent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 per cent. Given smokers, the likelihood of high tar deposit is 70 out of 100. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 out of 100.",
+  "transformed": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two . Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three . The marginal likelihood of smoking is 29 . Given nonsmokers, the likelihood of high tar deposit is 34 . Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 . Given smokers, the likelihood of high tar deposit is 70 . Given smokers and with no tar deposit, the likelihood of lung cancer is 19 ."
+ },
+ {
+  "candidate": "C_STRIP",
+  "mechanisms": [
+   "strip_unit"
+  ],
+  "raw": "The likelihood of manager signing the termination letter and employee being fired is thirteen per cent. The likelihood of manager not signing the termination letter and employee being fired is 57 out of 100. The marginal likelihood of manager signing the termination letter is 29 per cent.",
+  "transformed": "The likelihood of manager signing the termination letter and employee being fired is thirteen . The likelihood of manager not signing the termination letter and employee being fired is 57 . The marginal likelihood of manager signing the termination letter is 29 ."
+ },
+ {
+  "candidate": "C_STRIP",
+  "mechanisms": [
+   "strip_unit"
+  ],
+  "raw": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private.",
+  "transformed": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private."
+ },
+ {
+  "candidate": "C_STRIP",
+  "mechanisms": [
+   "strip_unit"
+  ],
+  "raw": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 out of 100. Given captains who release prisoners, the likelihood of the prisoner's death is 34 per cent.",
+  "transformed": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 . Given captains who release prisoners, the likelihood of the prisoner's death is 34 ."
+ },
+ {
+  "candidate": "C_STRIP",
+  "mechanisms": [
+   "strip_unit"
+  ],
+  "raw": "Given people who have a sister, the likelihood of the prisoner's death is 68 out of 100. Given people who do not have a sister, the likelihood of the prisoner's death is 26 per cent.",
+  "transformed": "Given people who have a sister, the likelihood of the prisoner's death is 68 . Given people who do not have a sister, the likelihood of the prisoner's death is 26 ."
+ },
+ {
+  "candidate": "C_STRIP",
+  "mechanisms": [
+   "strip_unit"
+  ],
+  "raw": "Given people considered unattractive, the likelihood of talent is 83 out of 100. Given people considered attractive, the likelihood of talent is eighty-three per cent. The marginal likelihood of attractive appearance is 94 per cent.",
+  "transformed": "Given people considered unattractive, the likelihood of talent is 83 . Given people considered attractive, the likelihood of talent is eighty-three . The marginal likelihood of attractive appearance is 94 ."
+ },
+ {
+  "candidate": "C_OUT100",
+  "mechanisms": [
+   "out_of_hundred"
+  ],
+  "raw": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two per cent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three per cent. The marginal likelihood of smoking is 29 per cent. Given nonsmokers, the likelihood of high tar deposit is 34 per cent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 per cent. Given smokers, the likelihood of high tar deposit is 70 out of 100. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 out of 100.",
+  "transformed": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two per cent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three per cent. The marginal likelihood of smoking is 29 per cent. Given nonsmokers, the likelihood of high tar deposit is 34 per cent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 per cent. Given smokers, the likelihood of high tar deposit is 70 percent. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 percent."
+ },
+ {
+  "candidate": "C_OUT100",
+  "mechanisms": [
+   "out_of_hundred"
+  ],
+  "raw": "The likelihood of manager signing the termination letter and employee being fired is thirteen per cent. The likelihood of manager not signing the termination letter and employee being fired is 57 out of 100. The marginal likelihood of manager signing the termination letter is 29 per cent.",
+  "transformed": "The likelihood of manager signing the termination letter and employee being fired is thirteen per cent. The likelihood of manager not signing the termination letter and employee being fired is 57 percent. The marginal likelihood of manager signing the termination letter is 29 per cent."
+ },
+ {
+  "candidate": "C_OUT100",
+  "mechanisms": [
+   "out_of_hundred"
+  ],
+  "raw": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private.",
+  "transformed": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private."
+ },
+ {
+  "candidate": "C_OUT100",
+  "mechanisms": [
+   "out_of_hundred"
+  ],
+  "raw": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 out of 100. Given captains who release prisoners, the likelihood of the prisoner's death is 34 per cent.",
+  "transformed": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 percent. Given captains who release prisoners, the likelihood of the prisoner's death is 34 per cent."
+ },
+ {
+  "candidate": "C_OUT100",
+  "mechanisms": [
+   "out_of_hundred"
+  ],
+  "raw": "Given people who have a sister, the likelihood of the prisoner's death is 68 out of 100. Given people who do not have a sister, the likelihood of the prisoner's death is 26 per cent.",
+  "transformed": "Given people who have a sister, the likelihood of the prisoner's death is 68 percent. Given people who do not have a sister, the likelihood of the prisoner's death is 26 per cent."
+ },
+ {
+  "candidate": "C_OUT100",
+  "mechanisms": [
+   "out_of_hundred"
+  ],
+  "raw": "Given people considered unattractive, the likelihood of talent is 83 out of 100. Given people considered attractive, the likelihood of talent is eighty-three per cent. The marginal likelihood of attractive appearance is 94 per cent.",
+  "transformed": "Given people considered unattractive, the likelihood of talent is 83 percent. Given people considered attractive, the likelihood of talent is eighty-three per cent. The marginal likelihood of attractive appearance is 94 per cent."
+ },
+ {
+  "candidate": "C_OUT100_UNIT",
+  "mechanisms": [
+   "out_of_hundred",
+   "unit_canon"
+  ],
+  "raw": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two per cent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three per cent. The marginal likelihood of smoking is 29 per cent. Given nonsmokers, the likelihood of high tar deposit is 34 per cent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 per cent. Given smokers, the likelihood of high tar deposit is 70 out of 100. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 out of 100.",
+  "transformed": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two percent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three percent. The marginal likelihood of smoking is 29 percent. Given nonsmokers, the likelihood of high tar deposit is 34 percent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 percent. Given smokers, the likelihood of high tar deposit is 70 percent. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 percent."
+ },
+ {
+  "candidate": "C_OUT100_UNIT",
+  "mechanisms": [
+   "out_of_hundred",
+   "unit_canon"
+  ],
+  "raw": "The likelihood of manager signing the termination letter and employee being fired is thirteen per cent. The likelihood of manager not signing the termination letter and employee being fired is 57 out of 100. The marginal likelihood of manager signing the termination letter is 29 per cent.",
+  "transformed": "The likelihood of manager signing the termination letter and employee being fired is thirteen percent. The likelihood of manager not signing the termination letter and employee being fired is 57 percent. The marginal likelihood of manager signing the termination letter is 29 percent."
+ },
+ {
+  "candidate": "C_OUT100_UNIT",
+  "mechanisms": [
+   "out_of_hundred",
+   "unit_canon"
+  ],
+  "raw": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private.",
+  "transformed": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private."
+ },
+ {
+  "candidate": "C_OUT100_UNIT",
+  "mechanisms": [
+   "out_of_hundred",
+   "unit_canon"
+  ],
+  "raw": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 out of 100. Given captains who release prisoners, the likelihood of the prisoner's death is 34 per cent.",
+  "transformed": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 percent. Given captains who release prisoners, the likelihood of the prisoner's death is 34 percent."
+ },
+ {
+  "candidate": "C_OUT100_UNIT",
+  "mechanisms": [
+   "out_of_hundred",
+   "unit_canon"
+  ],
+  "raw": "Given people who have a sister, the likelihood of the prisoner's death is 68 out of 100. Given people who do not have a sister, the likelihood of the prisoner's death is 26 per cent.",
+  "transformed": "Given people who have a sister, the likelihood of the prisoner's death is 68 percent. Given people who do not have a sister, the likelihood of the prisoner's death is 26 percent."
+ },
+ {
+  "candidate": "C_OUT100_UNIT",
+  "mechanisms": [
+   "out_of_hundred",
+   "unit_canon"
+  ],
+  "raw": "Given people considered unattractive, the likelihood of talent is 83 out of 100. Given people considered attractive, the likelihood of talent is eighty-three per cent. The marginal likelihood of attractive appearance is 94 per cent.",
+  "transformed": "Given people considered unattractive, the likelihood of talent is 83 percent. Given people considered attractive, the likelihood of talent is eighty-three percent. The marginal likelihood of attractive appearance is 94 percent."
+ },
+ {
+  "candidate": "C_SPELLED",
+  "mechanisms": [
+   "spelled_pct"
+  ],
+  "raw": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two per cent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three per cent. The marginal likelihood of smoking is 29 per cent. Given nonsmokers, the likelihood of high tar deposit is 34 per cent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 per cent. Given smokers, the likelihood of high tar deposit is 70 out of 100. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 out of 100.",
+  "transformed": "Given smokers and with high tar deposit, the likelihood of lung cancer is 52 percent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is 33 percent. The marginal likelihood of smoking is 29 per cent. Given nonsmokers, the likelihood of high tar deposit is 34 per cent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 per cent. Given smokers, the likelihood of high tar deposit is 70 out of 100. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 out of 100."
+ },
+ {
+  "candidate": "C_SPELLED",
+  "mechanisms": [
+   "spelled_pct"
+  ],
+  "raw": "The likelihood of manager signing the termination letter and employee being fired is thirteen per cent. The likelihood of manager not signing the termination letter and employee being fired is 57 out of 100. The marginal likelihood of manager signing the termination letter is 29 per cent.",
+  "transformed": "The likelihood of manager signing the termination letter and employee being fired is 13 percent. The likelihood of manager not signing the termination letter and employee being fired is 57 out of 100. The marginal likelihood of manager signing the termination letter is 29 per cent."
+ },
+ {
+  "candidate": "C_SPELLED",
+  "mechanisms": [
+   "spelled_pct"
+  ],
+  "raw": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private.",
+  "transformed": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private."
+ },
+ {
+  "candidate": "C_SPELLED",
+  "mechanisms": [
+   "spelled_pct"
+  ],
+  "raw": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 out of 100. Given captains who release prisoners, the likelihood of the prisoner's death is 34 per cent.",
+  "transformed": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 out of 100. Given captains who release prisoners, the likelihood of the prisoner's death is 34 per cent."
+ },
+ {
+  "candidate": "C_SPELLED",
+  "mechanisms": [
+   "spelled_pct"
+  ],
+  "raw": "Given people who have a sister, the likelihood of the prisoner's death is 68 out of 100. Given people who do not have a sister, the likelihood of the prisoner's death is 26 per cent.",
+  "transformed": "Given people who have a sister, the likelihood of the prisoner's death is 68 out of 100. Given people who do not have a sister, the likelihood of the prisoner's death is 26 per cent."
+ },
+ {
+  "candidate": "C_SPELLED",
+  "mechanisms": [
+   "spelled_pct"
+  ],
+  "raw": "Given people considered unattractive, the likelihood of talent is 83 out of 100. Given people considered attractive, the likelihood of talent is eighty-three per cent. The marginal likelihood of attractive appearance is 94 per cent.",
+  "transformed": "Given people considered unattractive, the likelihood of talent is 83 out of 100. Given people considered attractive, the likelihood of talent is 83 percent. The marginal likelihood of attractive appearance is 94 per cent."
+ },
+ {
+  "candidate": "C_SPELLED_UNIT",
+  "mechanisms": [
+   "spelled_pct",
+   "unit_canon"
+  ],
+  "raw": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two per cent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three per cent. The marginal likelihood of smoking is 29 per cent. Given nonsmokers, the likelihood of high tar deposit is 34 per cent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 per cent. Given smokers, the likelihood of high tar deposit is 70 out of 100. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 out of 100.",
+  "transformed": "Given smokers and with high tar deposit, the likelihood of lung cancer is 52 percent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is 33 percent. The marginal likelihood of smoking is 29 percent. Given nonsmokers, the likelihood of high tar deposit is 34 percent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 percent. Given smokers, the likelihood of high tar deposit is 70 percent. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 percent."
+ },
+ {
+  "candidate": "C_SPELLED_UNIT",
+  "mechanisms": [
+   "spelled_pct",
+   "unit_canon"
+  ],
+  "raw": "The likelihood of manager signing the termination letter and employee being fired is thirteen per cent. The likelihood of manager not signing the termination letter and employee being fired is 57 out of 100. The marginal likelihood of manager signing the termination letter is 29 per cent.",
+  "transformed": "The likelihood of manager signing the termination letter and employee being fired is 13 percent. The likelihood of manager not signing the termination letter and employee being fired is 57 percent. The marginal likelihood of manager signing the termination letter is 29 percent."
+ },
+ {
+  "candidate": "C_SPELLED_UNIT",
+  "mechanisms": [
+   "spelled_pct",
+   "unit_canon"
+  ],
+  "raw": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private.",
+  "transformed": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private."
+ },
+ {
+  "candidate": "C_SPELLED_UNIT",
+  "mechanisms": [
+   "spelled_pct",
+   "unit_canon"
+  ],
+  "raw": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 out of 100. Given captains who release prisoners, the likelihood of the prisoner's death is 34 per cent.",
+  "transformed": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 percent. Given captains who release prisoners, the likelihood of the prisoner's death is 34 percent."
+ },
+ {
+  "candidate": "C_SPELLED_UNIT",
+  "mechanisms": [
+   "spelled_pct",
+   "unit_canon"
+  ],
+  "raw": "Given people who have a sister, the likelihood of the prisoner's death is 68 out of 100. Given people who do not have a sister, the likelihood of the prisoner's death is 26 per cent.",
+  "transformed": "Given people who have a sister, the likelihood of the prisoner's death is 68 percent. Given people who do not have a sister, the likelihood of the prisoner's death is 26 percent."
+ },
+ {
+  "candidate": "C_SPELLED_UNIT",
+  "mechanisms": [
+   "spelled_pct",
+   "unit_canon"
+  ],
+  "raw": "Given people considered unattractive, the likelihood of talent is 83 out of 100. Given people considered attractive, the likelihood of talent is eighty-three per cent. The marginal likelihood of attractive appearance is 94 per cent.",
+  "transformed": "Given people considered unattractive, the likelihood of talent is 83 percent. Given people considered attractive, the likelihood of talent is 83 percent. The marginal likelihood of attractive appearance is 94 percent."
+ },
+ {
+  "candidate": "C_IN100",
+  "mechanisms": [
+   "in_hundred"
+  ],
+  "raw": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two per cent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three per cent. The marginal likelihood of smoking is 29 per cent. Given nonsmokers, the likelihood of high tar deposit is 34 per cent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 per cent. Given smokers, the likelihood of high tar deposit is 70 out of 100. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 out of 100.",
+  "transformed": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two per cent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three per cent. The marginal likelihood of smoking is 29 per cent. Given nonsmokers, the likelihood of high tar deposit is 34 per cent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 per cent. Given smokers, the likelihood of high tar deposit is 70 out of 100. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 out of 100."
+ },
+ {
+  "candidate": "C_IN100",
+  "mechanisms": [
+   "in_hundred"
+  ],
+  "raw": "The likelihood of manager signing the termination letter and employee being fired is thirteen per cent. The likelihood of manager not signing the termination letter and employee being fired is 57 out of 100. The marginal likelihood of manager signing the termination letter is 29 per cent.",
+  "transformed": "The likelihood of manager signing the termination letter and employee being fired is thirteen per cent. The likelihood of manager not signing the termination letter and employee being fired is 57 out of 100. The marginal likelihood of manager signing the termination letter is 29 per cent."
+ },
+ {
+  "candidate": "C_IN100",
+  "mechanisms": [
+   "in_hundred"
+  ],
+  "raw": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private.",
+  "transformed": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private."
+ },
+ {
+  "candidate": "C_IN100",
+  "mechanisms": [
+   "in_hundred"
+  ],
+  "raw": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 out of 100. Given captains who release prisoners, the likelihood of the prisoner's death is 34 per cent.",
+  "transformed": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 out of 100. Given captains who release prisoners, the likelihood of the prisoner's death is 34 per cent."
+ },
+ {
+  "candidate": "C_IN100",
+  "mechanisms": [
+   "in_hundred"
+  ],
+  "raw": "Given people who have a sister, the likelihood of the prisoner's death is 68 out of 100. Given people who do not have a sister, the likelihood of the prisoner's death is 26 per cent.",
+  "transformed": "Given people who have a sister, the likelihood of the prisoner's death is 68 out of 100. Given people who do not have a sister, the likelihood of the prisoner's death is 26 per cent."
+ },
+ {
+  "candidate": "C_IN100",
+  "mechanisms": [
+   "in_hundred"
+  ],
+  "raw": "Given people considered unattractive, the likelihood of talent is 83 out of 100. Given people considered attractive, the likelihood of talent is eighty-three per cent. The marginal likelihood of attractive appearance is 94 per cent.",
+  "transformed": "Given people considered unattractive, the likelihood of talent is 83 out of 100. Given people considered attractive, the likelihood of talent is eighty-three per cent. The marginal likelihood of attractive appearance is 94 per cent."
+ },
+ {
+  "candidate": "C_IN100_UNIT",
+  "mechanisms": [
+   "in_hundred",
+   "unit_canon"
+  ],
+  "raw": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two per cent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three per cent. The marginal likelihood of smoking is 29 per cent. Given nonsmokers, the likelihood of high tar deposit is 34 per cent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 per cent. Given smokers, the likelihood of high tar deposit is 70 out of 100. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 out of 100.",
+  "transformed": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two percent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three percent. The marginal likelihood of smoking is 29 percent. Given nonsmokers, the likelihood of high tar deposit is 34 percent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 percent. Given smokers, the likelihood of high tar deposit is 70 percent. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 percent."
+ },
+ {
+  "candidate": "C_IN100_UNIT",
+  "mechanisms": [
+   "in_hundred",
+   "unit_canon"
+  ],
+  "raw": "The likelihood of manager signing the termination letter and employee being fired is thirteen per cent. The likelihood of manager not signing the termination letter and employee being fired is 57 out of 100. The marginal likelihood of manager signing the termination letter is 29 per cent.",
+  "transformed": "The likelihood of manager signing the termination letter and employee being fired is thirteen percent. The likelihood of manager not signing the termination letter and employee being fired is 57 percent. The marginal likelihood of manager signing the termination letter is 29 percent."
+ },
+ {
+  "candidate": "C_IN100_UNIT",
+  "mechanisms": [
+   "in_hundred",
+   "unit_canon"
+  ],
+  "raw": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private.",
+  "transformed": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private."
+ },
+ {
+  "candidate": "C_IN100_UNIT",
+  "mechanisms": [
+   "in_hundred",
+   "unit_canon"
+  ],
+  "raw": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 out of 100. Given captains who release prisoners, the likelihood of the prisoner's death is 34 per cent.",
+  "transformed": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 percent. Given captains who release prisoners, the likelihood of the prisoner's death is 34 percent."
+ },
+ {
+  "candidate": "C_IN100_UNIT",
+  "mechanisms": [
+   "in_hundred",
+   "unit_canon"
+  ],
+  "raw": "Given people who have a sister, the likelihood of the prisoner's death is 68 out of 100. Given people who do not have a sister, the likelihood of the prisoner's death is 26 per cent.",
+  "transformed": "Given people who have a sister, the likelihood of the prisoner's death is 68 percent. Given people who do not have a sister, the likelihood of the prisoner's death is 26 percent."
+ },
+ {
+  "candidate": "C_IN100_UNIT",
+  "mechanisms": [
+   "in_hundred",
+   "unit_canon"
+  ],
+  "raw": "Given people considered unattractive, the likelihood of talent is 83 out of 100. Given people considered attractive, the likelihood of talent is eighty-three per cent. The marginal likelihood of attractive appearance is 94 per cent.",
+  "transformed": "Given people considered unattractive, the likelihood of talent is 83 percent. Given people considered attractive, the likelihood of talent is eighty-three percent. The marginal likelihood of attractive appearance is 94 percent."
+ },
+ {
+  "candidate": "C_DECIMAL",
+  "mechanisms": [
+   "decimal_canon"
+  ],
+  "raw": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two per cent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three per cent. The marginal likelihood of smoking is 29 per cent. Given nonsmokers, the likelihood of high tar deposit is 34 per cent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 per cent. Given smokers, the likelihood of high tar deposit is 70 out of 100. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 out of 100.",
+  "transformed": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two per cent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three per cent. The marginal likelihood of smoking is 29 per cent. Given nonsmokers, the likelihood of high tar deposit is 34 per cent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 per cent. Given smokers, the likelihood of high tar deposit is 70 out of 100. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 out of 100."
+ },
+ {
+  "candidate": "C_DECIMAL",
+  "mechanisms": [
+   "decimal_canon"
+  ],
+  "raw": "The likelihood of manager signing the termination letter and employee being fired is thirteen per cent. The likelihood of manager not signing the termination letter and employee being fired is 57 out of 100. The marginal likelihood of manager signing the termination letter is 29 per cent.",
+  "transformed": "The likelihood of manager signing the termination letter and employee being fired is thirteen per cent. The likelihood of manager not signing the termination letter and employee being fired is 57 out of 100. The marginal likelihood of manager signing the termination letter is 29 per cent."
+ },
+ {
+  "candidate": "C_DECIMAL",
+  "mechanisms": [
+   "decimal_canon"
+  ],
+  "raw": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private.",
+  "transformed": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private."
+ },
+ {
+  "candidate": "C_DECIMAL",
+  "mechanisms": [
+   "decimal_canon"
+  ],
+  "raw": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 out of 100. Given captains who release prisoners, the likelihood of the prisoner's death is 34 per cent.",
+  "transformed": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 out of 100. Given captains who release prisoners, the likelihood of the prisoner's death is 34 per cent."
+ },
+ {
+  "candidate": "C_DECIMAL",
+  "mechanisms": [
+   "decimal_canon"
+  ],
+  "raw": "Given people who have a sister, the likelihood of the prisoner's death is 68 out of 100. Given people who do not have a sister, the likelihood of the prisoner's death is 26 per cent.",
+  "transformed": "Given people who have a sister, the likelihood of the prisoner's death is 68 out of 100. Given people who do not have a sister, the likelihood of the prisoner's death is 26 per cent."
+ },
+ {
+  "candidate": "C_DECIMAL",
+  "mechanisms": [
+   "decimal_canon"
+  ],
+  "raw": "Given people considered unattractive, the likelihood of talent is 83 out of 100. Given people considered attractive, the likelihood of talent is eighty-three per cent. The marginal likelihood of attractive appearance is 94 per cent.",
+  "transformed": "Given people considered unattractive, the likelihood of talent is 83 out of 100. Given people considered attractive, the likelihood of talent is eighty-three per cent. The marginal likelihood of attractive appearance is 94 per cent."
+ },
+ {
+  "candidate": "C_DECIMAL_UNIT",
+  "mechanisms": [
+   "decimal_canon",
+   "unit_canon"
+  ],
+  "raw": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two per cent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three per cent. The marginal likelihood of smoking is 29 per cent. Given nonsmokers, the likelihood of high tar deposit is 34 per cent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 per cent. Given smokers, the likelihood of high tar deposit is 70 out of 100. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 out of 100.",
+  "transformed": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two percent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three percent. The marginal likelihood of smoking is 29 percent. Given nonsmokers, the likelihood of high tar deposit is 34 percent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 percent. Given smokers, the likelihood of high tar deposit is 70 percent. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 percent."
+ },
+ {
+  "candidate": "C_DECIMAL_UNIT",
+  "mechanisms": [
+   "decimal_canon",
+   "unit_canon"
+  ],
+  "raw": "The likelihood of manager signing the termination letter and employee being fired is thirteen per cent. The likelihood of manager not signing the termination letter and employee being fired is 57 out of 100. The marginal likelihood of manager signing the termination letter is 29 per cent.",
+  "transformed": "The likelihood of manager signing the termination letter and employee being fired is thirteen percent. The likelihood of manager not signing the termination letter and employee being fired is 57 percent. The marginal likelihood of manager signing the termination letter is 29 percent."
+ },
+ {
+  "candidate": "C_DECIMAL_UNIT",
+  "mechanisms": [
+   "decimal_canon",
+   "unit_canon"
+  ],
+  "raw": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private.",
+  "transformed": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private."
+ },
+ {
+  "candidate": "C_DECIMAL_UNIT",
+  "mechanisms": [
+   "decimal_canon",
+   "unit_canon"
+  ],
+  "raw": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 out of 100. Given captains who release prisoners, the likelihood of the prisoner's death is 34 per cent.",
+  "transformed": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 percent. Given captains who release prisoners, the likelihood of the prisoner's death is 34 percent."
+ },
+ {
+  "candidate": "C_DECIMAL_UNIT",
+  "mechanisms": [
+   "decimal_canon",
+   "unit_canon"
+  ],
+  "raw": "Given people who have a sister, the likelihood of the prisoner's death is 68 out of 100. Given people who do not have a sister, the likelihood of the prisoner's death is 26 per cent.",
+  "transformed": "Given people who have a sister, the likelihood of the prisoner's death is 68 percent. Given people who do not have a sister, the likelihood of the prisoner's death is 26 percent."
+ },
+ {
+  "candidate": "C_DECIMAL_UNIT",
+  "mechanisms": [
+   "decimal_canon",
+   "unit_canon"
+  ],
+  "raw": "Given people considered unattractive, the likelihood of talent is 83 out of 100. Given people considered attractive, the likelihood of talent is eighty-three per cent. The marginal likelihood of attractive appearance is 94 per cent.",
+  "transformed": "Given people considered unattractive, the likelihood of talent is 83 percent. Given people considered attractive, the likelihood of talent is eighty-three percent. The marginal likelihood of attractive appearance is 94 percent."
+ },
+ {
+  "candidate": "C_COLON",
+  "mechanisms": [
+   "colon_ratio"
+  ],
+  "raw": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two per cent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three per cent. The marginal likelihood of smoking is 29 per cent. Given nonsmokers, the likelihood of high tar deposit is 34 per cent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 per cent. Given smokers, the likelihood of high tar deposit is 70 out of 100. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 out of 100.",
+  "transformed": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two per cent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three per cent. The marginal likelihood of smoking is 29 per cent. Given nonsmokers, the likelihood of high tar deposit is 34 per cent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 per cent. Given smokers, the likelihood of high tar deposit is 70 out of 100. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 out of 100."
+ },
+ {
+  "candidate": "C_COLON",
+  "mechanisms": [
+   "colon_ratio"
+  ],
+  "raw": "The likelihood of manager signing the termination letter and employee being fired is thirteen per cent. The likelihood of manager not signing the termination letter and employee being fired is 57 out of 100. The marginal likelihood of manager signing the termination letter is 29 per cent.",
+  "transformed": "The likelihood of manager signing the termination letter and employee being fired is thirteen per cent. The likelihood of manager not signing the termination letter and employee being fired is 57 out of 100. The marginal likelihood of manager signing the termination letter is 29 per cent."
+ },
+ {
+  "candidate": "C_COLON",
+  "mechanisms": [
+   "colon_ratio"
+  ],
+  "raw": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private.",
+  "transformed": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private."
+ },
+ {
+  "candidate": "C_COLON",
+  "mechanisms": [
+   "colon_ratio"
+  ],
+  "raw": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 out of 100. Given captains who release prisoners, the likelihood of the prisoner's death is 34 per cent.",
+  "transformed": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 out of 100. Given captains who release prisoners, the likelihood of the prisoner's death is 34 per cent."
+ },
+ {
+  "candidate": "C_COLON",
+  "mechanisms": [
+   "colon_ratio"
+  ],
+  "raw": "Given people who have a sister, the likelihood of the prisoner's death is 68 out of 100. Given people who do not have a sister, the likelihood of the prisoner's death is 26 per cent.",
+  "transformed": "Given people who have a sister, the likelihood of the prisoner's death is 68 out of 100. Given people who do not have a sister, the likelihood of the prisoner's death is 26 per cent."
+ },
+ {
+  "candidate": "C_COLON",
+  "mechanisms": [
+   "colon_ratio"
+  ],
+  "raw": "Given people considered unattractive, the likelihood of talent is 83 out of 100. Given people considered attractive, the likelihood of talent is eighty-three per cent. The marginal likelihood of attractive appearance is 94 per cent.",
+  "transformed": "Given people considered unattractive, the likelihood of talent is 83 out of 100. Given people considered attractive, the likelihood of talent is eighty-three per cent. The marginal likelihood of attractive appearance is 94 per cent."
+ },
+ {
+  "candidate": "C_PEREVERY",
+  "mechanisms": [
+   "per_every_hundred"
+  ],
+  "raw": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two per cent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three per cent. The marginal likelihood of smoking is 29 per cent. Given nonsmokers, the likelihood of high tar deposit is 34 per cent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 per cent. Given smokers, the likelihood of high tar deposit is 70 out of 100. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 out of 100.",
+  "transformed": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two per cent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three per cent. The marginal likelihood of smoking is 29 per cent. Given nonsmokers, the likelihood of high tar deposit is 34 per cent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 per cent. Given smokers, the likelihood of high tar deposit is 70 out of 100. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 out of 100."
+ },
+ {
+  "candidate": "C_PEREVERY",
+  "mechanisms": [
+   "per_every_hundred"
+  ],
+  "raw": "The likelihood of manager signing the termination letter and employee being fired is thirteen per cent. The likelihood of manager not signing the termination letter and employee being fired is 57 out of 100. The marginal likelihood of manager signing the termination letter is 29 per cent.",
+  "transformed": "The likelihood of manager signing the termination letter and employee being fired is thirteen per cent. The likelihood of manager not signing the termination letter and employee being fired is 57 out of 100. The marginal likelihood of manager signing the termination letter is 29 per cent."
+ },
+ {
+  "candidate": "C_PEREVERY",
+  "mechanisms": [
+   "per_every_hundred"
+  ],
+  "raw": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private.",
+  "transformed": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private."
+ },
+ {
+  "candidate": "C_PEREVERY",
+  "mechanisms": [
+   "per_every_hundred"
+  ],
+  "raw": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 out of 100. Given captains who release prisoners, the likelihood of the prisoner's death is 34 per cent.",
+  "transformed": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 out of 100. Given captains who release prisoners, the likelihood of the prisoner's death is 34 per cent."
+ },
+ {
+  "candidate": "C_PEREVERY",
+  "mechanisms": [
+   "per_every_hundred"
+  ],
+  "raw": "Given people who have a sister, the likelihood of the prisoner's death is 68 out of 100. Given people who do not have a sister, the likelihood of the prisoner's death is 26 per cent.",
+  "transformed": "Given people who have a sister, the likelihood of the prisoner's death is 68 out of 100. Given people who do not have a sister, the likelihood of the prisoner's death is 26 per cent."
+ },
+ {
+  "candidate": "C_PEREVERY",
+  "mechanisms": [
+   "per_every_hundred"
+  ],
+  "raw": "Given people considered unattractive, the likelihood of talent is 83 out of 100. Given people considered attractive, the likelihood of talent is eighty-three per cent. The marginal likelihood of attractive appearance is 94 per cent.",
+  "transformed": "Given people considered unattractive, the likelihood of talent is 83 out of 100. Given people considered attractive, the likelihood of talent is eighty-three per cent. The marginal likelihood of attractive appearance is 94 per cent."
+ },
+ {
+  "candidate": "C_ALL",
+  "mechanisms": [
+   "spelled_pct",
+   "out_of_hundred",
+   "in_hundred",
+   "decimal_canon",
+   "unit_canon"
+  ],
+  "raw": "Given smokers and with high tar deposit, the likelihood of lung cancer is fifty-two per cent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is thirty-three per cent. The marginal likelihood of smoking is 29 per cent. Given nonsmokers, the likelihood of high tar deposit is 34 per cent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 per cent. Given smokers, the likelihood of high tar deposit is 70 out of 100. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 out of 100.",
+  "transformed": "Given smokers and with high tar deposit, the likelihood of lung cancer is 52 percent. Given nonsmokers and with no tar deposit, the likelihood of lung cancer is 33 percent. The marginal likelihood of smoking is 29 percent. Given nonsmokers, the likelihood of high tar deposit is 34 percent. Given nonsmokers and with high tar deposit, the likelihood of lung cancer is 62 percent. Given smokers, the likelihood of high tar deposit is 70 percent. Given smokers and with no tar deposit, the likelihood of lung cancer is 19 percent."
+ },
+ {
+  "candidate": "C_ALL",
+  "mechanisms": [
+   "spelled_pct",
+   "out_of_hundred",
+   "in_hundred",
+   "decimal_canon",
+   "unit_canon"
+  ],
+  "raw": "The likelihood of manager signing the termination letter and employee being fired is thirteen per cent. The likelihood of manager not signing the termination letter and employee being fired is 57 out of 100. The marginal likelihood of manager signing the termination letter is 29 per cent.",
+  "transformed": "The likelihood of manager signing the termination letter and employee being fired is 13 percent. The likelihood of manager not signing the termination letter and employee being fired is 57 percent. The marginal likelihood of manager signing the termination letter is 29 percent."
+ },
+ {
+  "candidate": "C_ALL",
+  "mechanisms": [
+   "spelled_pct",
+   "out_of_hundred",
+   "in_hundred",
+   "decimal_canon",
+   "unit_canon"
+  ],
+  "raw": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private.",
+  "transformed": "Method 1: We look directly at how the captain correlates with prisoner in general. Method 2: We look at this correlation case by case according to the private."
+ },
+ {
+  "candidate": "C_ALL",
+  "mechanisms": [
+   "spelled_pct",
+   "out_of_hundred",
+   "in_hundred",
+   "decimal_canon",
+   "unit_canon"
+  ],
+  "raw": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 out of 100. Given captains who release prisoners, the likelihood of the prisoner's death is 34 per cent.",
+  "transformed": "Given captains who execute prisoners, the likelihood of the prisoner's death is 71 percent. Given captains who release prisoners, the likelihood of the prisoner's death is 34 percent."
+ },
+ {
+  "candidate": "C_ALL",
+  "mechanisms": [
+   "spelled_pct",
+   "out_of_hundred",
+   "in_hundred",
+   "decimal_canon",
+   "unit_canon"
+  ],
+  "raw": "Given people who have a sister, the likelihood of the prisoner's death is 68 out of 100. Given people who do not have a sister, the likelihood of the prisoner's death is 26 per cent.",
+  "transformed": "Given people who have a sister, the likelihood of the prisoner's death is 68 percent. Given people who do not have a sister, the likelihood of the prisoner's death is 26 percent."
+ },
+ {
+  "candidate": "C_ALL",
+  "mechanisms": [
+   "spelled_pct",
+   "out_of_hundred",
+   "in_hundred",
+   "decimal_canon",
+   "unit_canon"
+  ],
+  "raw": "Given people considered unattractive, the likelihood of talent is 83 out of 100. Given people considered attractive, the likelihood of talent is eighty-three per cent. The marginal likelihood of attractive appearance is 94 per cent.",
+  "transformed": "Given people considered unattractive, the likelihood of talent is 83 percent. Given people considered attractive, the likelihood of talent is 83 percent. The marginal likelihood of attractive appearance is 94 percent."
+ }
+]

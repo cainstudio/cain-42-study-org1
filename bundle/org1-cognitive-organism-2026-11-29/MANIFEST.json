@@ -1,0 +1,217 @@
+{
+ "schema": "cain42.org1.manifest.v1",
+ "evolution": "ORG-1",
+ "generated_at": "2026-11-29T14:00:49Z",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "files": [
+  {
+   "path": "CAPABILITY_SPEC.json",
+   "sha256": "30fb93e8992c9e24aef0adf5e0aec57df07ffac9ce66c3393571cd617efee39e",
+   "bytes": 2645
+  },
+  {
+   "path": "DEVIATIONS.json",
+   "sha256": "dd1e8b2950249c8e04abe7a95edb3d24fea71a10bfe68afc577c595eaf60ca54",
+   "bytes": 168
+  },
+  {
+   "path": "LIMITATIONS.md",
+   "sha256": "6a2933cdbaa8f54ec8c1cf629da74d63dac263828852058bff17e84f726a6261",
+   "bytes": 1344
+  },
+  {
+   "path": "ORG1_MANIFEST.json",
+   "sha256": "48b62d7ec962d2a16102045d4ee2cb7a0def548ddfb59a67e5df481e5296045e",
+   "bytes": 6991
+  },
+  {
+   "path": "ORG1_PREREGISTRATION.json",
+   "sha256": "81d0273ab3f562a3ae4adb4ec472de907c0fd59ad7fb1be8ff6cbd15e5a221b1",
+   "bytes": 3773
+  },
+  {
+   "path": "ORG1_PUBLIC_CHECK.json",
+   "sha256": "ba10edaad2aba4a56825201a49b76883565a2c2c4ac14c5cdf7f68c665661d2c",
+   "bytes": 618
+  },
+  {
+   "path": "ORG1_REGISTRY.json",
+   "sha256": "06212663728ebda3a2c04ff337ae9361f7401fcb58bda279c1c56abd46ec7d48",
+   "bytes": 9252
+  },
+  {
+   "path": "ORG1_ROWS_G1_verify_spelled.json",
+   "sha256": "7fa2aa59f48971cb03503ef8a5041722e262a2303b9cbeb6eddd32b9390932dc",
+   "bytes": 328255
+  },
+  {
+   "path": "ORG1_ROWS_G2_verify_pct_word.json",
+   "sha256": "abcbd01255931882cec777060d89d1edfe499d6d1e6813ff5a1a27ef7c487ad0",
+   "bytes": 323487
+  },
+  {
+   "path": "ORG1_ROWS_composition.json",
+   "sha256": "61b567bf01e0a003a30159e1f11932614bf68b77f0aafc5d1fad69fce7f9a1d9",
+   "bytes": 1979269
+  },
+  {
+   "path": "ORG1_ROWS_holdout_primary_decimal.json",
+   "sha256": "49b9908391f8300e28709c93b544118c6236cb9bad9a7919bbed8ff5e0f31c48",
+   "bytes": 753953
+  },
+  {
+   "path": "ORG1_ROWS_holdout_primary_in_hundred.json",
+   "sha256": "acad7fadd4bb891e21c9ba4ff62edde3f2eb4358a2fb9f78549552c5b7c23ceb",
+   "bytes": 758487
+  },
+  {
+   "path": "ORG1_ROWS_holdout_primary_mixed.json",
+   "sha256": "f63b483ad98eec3d0e45adae4ce52167f32842e1515d9bd4513852c18df07435",
+   "bytes": 748063
+  },
+  {
+   "path": "ORG1_ROWS_holdout_primary_original.json",
+   "sha256": "5e7aeebfccf3372295d947b3d590495673ed638d67c53aca0faeedc2fa6cadef",
+   "bytes": 725903
+  },
+  {
+   "path": "ORG1_ROWS_holdout_primary_out_of_100.json",
+   "sha256": "c0ff33fbabe082f200c5fcb8b745d24e15e04cf2c133d2251f7e316a2d68391e",
+   "bytes": 751687
+  },
+  {
+   "path": "ORG1_ROWS_holdout_primary_pct_phrase.json",
+   "sha256": "431701c5385272cfa33169ce7de811b89fb3d485e97da5582554c6a569473a1b",
+   "bytes": 756011
+  },
+  {
+   "path": "ORG1_ROWS_holdout_primary_pct_word.json",
+   "sha256": "9e5ca1c966fda77dab6ea33842338f20992cec427c008bacd0bc3389f8f2705c",
+   "bytes": 733829
+  },
+  {
+   "path": "ORG1_ROWS_holdout_primary_per_cent.json",
+   "sha256": "5dd7c87627da2fb2875cc30ee6eb31e6b82bd175cc2203a3d333b06e92f5d066",
+   "bytes": 740011
+  },
+  {
+   "path": "ORG1_ROWS_holdout_primary_ratio_colon.json",
+   "sha256": "41b419b75cd9390ed61544355bc14d289e653aeb48a571bca9368544c3b0e659",
+   "bytes": 732727
+  },
+  {
+   "path": "ORG1_ROWS_holdout_primary_spelled.json",
+   "sha256": "f355f71b6da597cf654955b3fe5d24c63770510d1b3c1b256fb752bebe886840",
+   "bytes": 751723
+  },
+  {
+   "path": "ORG1_ROWS_holdout_replication_decimal.json",
+   "sha256": "7bef6158528b8d68dd8e91ec6faa3bb068830f6e0331ec6f23d2c5e878838f6e",
+   "bytes": 744491
+  },
+  {
+   "path": "ORG1_ROWS_holdout_replication_in_hundred.json",
+   "sha256": "35329f995077669bfdd8e9465895925dbfae373598a53bf23c44ef733ef942ab",
+   "bytes": 751013
+  },
+  {
+   "path": "ORG1_ROWS_holdout_replication_mixed.json",
+   "sha256": "4800861919cd873918e4a6b74087acd424179a19799ba9771855117f503707b4",
+   "bytes": 750719
+  },
+  {
+   "path": "ORG1_ROWS_holdout_replication_original.json",
+   "sha256": "fb1dae028e841b2808a4c836bc1d5b1400760aa4b391898e7efd8ce73f54b421",
+   "bytes": 747077
+  },
+  {
+   "path": "ORG1_ROWS_holdout_replication_out_of_100.json",
+   "sha256": "197e825b495520ac7c70b5f59eaa12989e454dd77ea8c6cd4e5e19e156977b72",
+   "bytes": 772603
+  },
+  {
+   "path": "ORG1_ROWS_holdout_replication_pct_phrase.json",
+   "sha256": "c33ad3e442b8dd758981653b65943485ed3ffa0c00287de49fb1e71e4038b8af",
+   "bytes": 750421
+  },
+  {
+   "path": "ORG1_ROWS_holdout_replication_pct_word.json",
+   "sha256": "5a5431ffefbe466ecc0629c0d3de604ae9f095eb35780d96869be03cdeb9aefb",
+   "bytes": 734595
+  },
+  {
+   "path": "ORG1_ROWS_holdout_replication_per_cent.json",
+   "sha256": "0a40cb720054bc4ac5d9112baf30cb6ee675f8202066c7ca715a6eca8e0ed8d5",
+   "bytes": 757713
+  },
+  {
+   "path": "ORG1_ROWS_holdout_replication_ratio_colon.json",
+   "sha256": "44d2f3217622cbc906ed0818e5ff6b0cbafa01cc031e8126b0b107c59fbf0ff2",
+   "bytes": 746479
+  },
+  {
+   "path": "ORG1_ROWS_holdout_replication_spelled.json",
+   "sha256": "5849c99d31beaf4bc75117de9dd9f0e95293bfc2936ed22e647f9145be3c6e7f",
+   "bytes": 745613
+  },
+  {
+   "path": "ORG1_ROWS_transfer_primary.json",
+   "sha256": "e7f61a966b6f7f313c9727367f2064339c21aa19b1d3c5cdb38214e0360aeb28",
+   "bytes": 249417
+  },
+  {
+   "path": "ORG1_ROWS_transfer_replication.json",
+   "sha256": "51655f288685d214555f54d93a32a6dffc8f85a5a570e02464c80098524b6a32",
+   "bytes": 250303
+  },
+  {
+   "path": "ORG1_RUN_REPORT.json",
+   "sha256": "a550aec30aafaff198270f07047dc0c41d410986d97ff8c5bd5dce67f74eeb8f",
+   "bytes": 24933
+  },
+  {
+   "path": "ORG1_SNAPSHOT.json",
+   "sha256": "ab4f9d8c46f8c125fe56fb0b323242d267b2dde8a627b1c93426083616330f0c",
+   "bytes": 13740
+  },
+  {
+   "path": "ORG1_TAMPER_RESULTS.json",
+   "sha256": "1de4f443432fc075395bf5bb47866b7c1699cc675a7bc54c88c3ed226a0fd16c",
+   "bytes": 350
+  },
+  {
+   "path": "PREREGISTRATION.md",
+   "sha256": "ed6ede75a922634d1ce53dd5319d797997b543b4a4cde42a055703ab413d8e9e",
+   "bytes": 1454
+  },
+  {
+   "path": "capability_probe.json",
+   "sha256": "d127fd49038c7d4de8f203f5a3b4e2123db76e4d5d4d0afd993092f5d302751b",
+   "bytes": 54387
+  },
+  {
+   "path": "verify_org1_offline.py",
+   "sha256": "72cae2a484f91f6fe379fb3cc33a60913055f18190a948435a723c2de0345c0b",
+   "bytes": 11166
+  }
+ ],
+ "merkle_root": "20c54b3f21afa3ba234ce0bffbc88f2a188f42c4b9230adcc9bd3f0ce508551b",
+ "verification": {
+  "run": "python3 -I verify_org1_offline.py",
+  "recomputes": [
+   "manifest signature",
+   "file hashes",
+   "merkle root",
+   "registry chain and signatures",
+   "capability transformations",
+   "every reported aggregate and hypothesis from the raw rows"
+  ],
+  "does_not": [
+   "re-execute the E161 causal solver",
+   "prove the scientific claim is true",
+   "constitute independent review or replication"
+  ]
+ },
+ "signature": "cda5b4189516a9d2985c756374f9cae32930fa3d3bd472a34d51e5e03284203062b84b35bf5c98552ccaa18a82fcdc25fd52c3d1a3c24f3bc1f44f5ec576cd0e",
+ "public_key": "322ac201af9345a69c0658c98d36050fa5ec1553525ded913dd35cf642f3be4d"
+}
