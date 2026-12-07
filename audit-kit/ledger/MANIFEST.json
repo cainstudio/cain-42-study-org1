@@ -1,0 +1,10 @@
+{
+ "schema": "cain42.omega_content_ledger.manifest.v1",
+ "files": {
+  "EXCEPTIONS.json": "01dacb96b70d0b5df52ad6340d5e5497958689d5313ed27805fae6348c82317d",
+  "LEDGER.json": "3278e57c9db1e9c106f812295313652673955a850fe8e2240755e823a7b57e62",
+  "README.md": "ac48521aabe5a42208b84173e052c70ec0444a5c57000089412bd4c58e617e87",
+  "verify_content_ledger.py": "3661b4b5cd5e7c03b4d1ac4123e6f187bd16d2f9d7872630eaf5e1078acabf33"
+ },
+ "merkle_root": "1e076870f14b18ddeafeb10b60ebc05977cc1147ff8c8424475d4f00bc847cca"
+}

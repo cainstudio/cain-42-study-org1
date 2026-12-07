@@ -1,0 +1,96 @@
+{
+ "e148-confirmatory-rsi-2026-11-22": {
+  "seal": "OMEGA-000000080",
+  "problems": [
+   "missing:candidate/agent_e148.py",
+   "missing:parent/agent_e147.py",
+   "missing:source_diffs/e147_to_e148_agent.diff",
+   "missing:source_diffs/g147_to_g148_config.diff"
+  ],
+  "why": "Sealed NO. Agent source withdrawn from public view; hashes remain in the manifest."
+ },
+ "e165-self-improver-breakthrough-2026-11-24": {
+  "seal": "OMEGA-000000101",
+  "problems": [
+   "missing:candidate-diffs/seed0.diff",
+   "missing:candidate-diffs/seed1.diff",
+   "missing:candidate-diffs/seed2.diff",
+   "missing:candidate-diffs/seed3.diff",
+   "missing:candidate-diffs/seed4.diff",
+   "missing:raw/sources.json"
+  ],
+  "why": "Six candidate source diffs are withheld (IP); their hashes remain in the manifest. The public verifier cannot fully pass without them."
+ },
+ "e287-four-oracle-2026-11-25": {
+  "seal": "OMEGA-000000242",
+  "problems": [
+   "bundle_not_published:same_root_as:e287-adaptive-collusion-2026-11-25"
+  ],
+  "why": "Bundle was renamed; the identical root is published and sealed as e287-adaptive-collusion-2026-11-25."
+ },
+ "e369-flat-budget-2026-11-26.denied-398": {
+  "seal": "OMEGA-000000398",
+  "problems": [
+   "bundle_not_published"
+  ],
+  "why": "Sealed NO for a first attempt that was never published. The corrected bundle was sealed separately as OMEGA-000000404."
+ },
+ "rsi-sixth-rung-2026-11-30": {
+  "seal": "OMEGA-000001317",
+  "problems": [
+   "bundle_not_published:same_root_as:rsi-rungs-sixth-2026-11-30"
+  ],
+  "why": "Sealed NO; the bundle was renamed and the same root is published as rsi-rungs-sixth-2026-11-30."
+ },
+ "leve9-research-system-2026-12-01": {
+  "seal": "OMEGA-000001525",
+  "problems": [
+   "weak_root_covers_first_file_only"
+  ],
+  "why": "The study's Merkle step omits the right-hand node, so the sealed root commits only to the first listed file. The bundle's signed manifest and its verifier still check every file. All current files are committed by the omega-content-ledger-2026-12-07 bundle, from that date onward, not retroactively."
+ },
+ "levx-powered-level-e-2026-12-01": {
+  "seal": "OMEGA-000001538",
+  "problems": [
+   "weak_root_covers_first_file_only"
+  ],
+  "why": "The study's Merkle step omits the right-hand node, so the sealed root commits only to the first listed file. The bundle's signed manifest and its verifier still check every file. All current files are committed by the omega-content-ledger-2026-12-07 bundle, from that date onward, not retroactively."
+ },
+ "arcx-color-role-2026-12-01": {
+  "seal": "OMEGA-000001546",
+  "problems": [
+   "weak_root_covers_first_file_only"
+  ],
+  "why": "The study's Merkle step omits the right-hand node, so the sealed root commits only to the first listed file. The bundle's signed manifest and its verifier still check every file. All current files are committed by the omega-content-ledger-2026-12-07 bundle, from that date onward, not retroactively."
+ },
+ "rca-rsi-failure-2026-12-01": {
+  "seal": "OMEGA-000001560",
+  "problems": [
+   "weak_root_covers_first_file_only"
+  ],
+  "why": "The study's Merkle step omits the right-hand node, so the sealed root commits only to the first listed file. The bundle's signed manifest and its verifier still check every file. All current files are committed by the omega-content-ledger-2026-12-07 bundle, from that date onward, not retroactively."
+ },
+ "ksr26-model-invented-miners-2026-12-02": {
+  "seal": "OMEGA-000001656",
+  "problems": [
+   "missing:KSR26_MINER_G1.py",
+   "missing:KSR26_MINER_G2.py",
+   "missing:KSR26_MINER_G3.py"
+  ],
+  "why": "Sealed NO. Model-written source withdrawn from public view; hashes remain in the manifest."
+ },
+ "arcx2-object-centric-2026-12-02": {
+  "seal": "OMEGA-000001659",
+  "problems": [
+   "weak_root_covers_first_file_only"
+  ],
+  "why": "The study's Merkle step omits the right-hand node, so the sealed root commits only to the first listed file. The bundle's signed manifest and its verifier still check every file. All current files are committed by the omega-content-ledger-2026-12-07 bundle, from that date onward, not retroactively."
+ },
+ "ksr69-frozen-200-controlled-curriculum-2026-12-05": {
+  "seal": "OMEGA-000002036",
+  "problems": [
+   "missing:keys/ksr69_frozen_ed25519.key"
+  ],
+  "why": "The manifest lists the study private signing key. It must stay unpublished; that key is retired as exposed, so the study signature proves nothing about origin."
+ }
+}

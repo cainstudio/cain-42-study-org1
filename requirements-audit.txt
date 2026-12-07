@@ -1,0 +1,4 @@
+cryptography
+# a few bundle verifiers also recompute statistics or algebra with these; without them they report BLOCKED
+numpy
+sympy
